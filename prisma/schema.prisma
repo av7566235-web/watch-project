@@ -1,0 +1,122 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+enum Role {
+  USER
+  ADMIN
+}
+
+enum SubscriptionPlan {
+  FREE
+  STARTER
+  GROWTH
+  AGENCY
+}
+
+enum PackageType {
+  STRATEGY
+  CALENDAR
+  CAPTION
+  REEL_SCRIPT
+  IMAGE_PROMPT
+}
+
+model User {
+  id                String            @id @default(cuid())
+  name              String?
+  email             String            @unique
+  emailVerified     DateTime?
+  image             String?
+  passwordHash      String?
+  role              Role              @default(USER)
+  plan              SubscriptionPlan  @default(FREE)
+  stripeCustomerId  String?
+  stripeSubId       String?
+  accounts          Account[]
+  sessions          Session[]
+  clients           Client[]
+  packages          MarketingPackage[]
+  createdAt         DateTime          @default(now())
+  updatedAt         DateTime          @updatedAt
+}
+
+model Account {
+  id                String  @id @default(cuid())
+  userId            String
+  type              String
+  provider          String
+  providerAccountId String
+  refresh_token     String? @db.Text
+  access_token      String? @db.Text
+  expires_at        Int?
+  token_type        String?
+  scope             String?
+  id_token          String? @db.Text
+  session_state     String?
+  user              User    @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([provider, providerAccountId])
+}
+
+model Session {
+  id           String   @id @default(cuid())
+  sessionToken String   @unique
+  userId       String
+  expires      DateTime
+  user         User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+}
+
+model VerificationToken {
+  identifier String
+  token      String   @unique
+  expires    DateTime
+
+  @@unique([identifier, token])
+}
+
+model Client {
+  id          String             @id @default(cuid())
+  ownerId     String
+  name        String
+  industry    String
+  website     String?
+  audience    String
+  goals       String
+  tone        String
+  channels    String[]
+  owner       User               @relation(fields: [ownerId], references: [id], onDelete: Cascade)
+  intakes     BusinessIntake[]
+  packages    MarketingPackage[]
+  createdAt   DateTime           @default(now())
+  updatedAt   DateTime           @updatedAt
+}
+
+model BusinessIntake {
+  id           String   @id @default(cuid())
+  clientId     String
+  offer        String
+  differentiator String
+  competitors  String
+  budget       String
+  constraints  String?
+  client       Client   @relation(fields: [clientId], references: [id], onDelete: Cascade)
+  createdAt    DateTime @default(now())
+}
+
+model MarketingPackage {
+  id        String      @id @default(cuid())
+  userId    String
+  clientId  String
+  type      PackageType
+  title     String
+  content   Json
+  user      User        @relation(fields: [userId], references: [id], onDelete: Cascade)
+  client    Client      @relation(fields: [clientId], references: [id], onDelete: Cascade)
+  createdAt DateTime    @default(now())
+}

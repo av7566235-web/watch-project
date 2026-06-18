@@ -1,0 +1,2070 @@
+0 verbose cli C:\Program Files\nodejs\node.exe C:\Program Files\nodejs\node_modules\npm\bin\npm-cli.js
+1 info using npm@11.13.0
+2 info using node@v24.16.0
+3 silly config load:file:C:\Program Files\nodejs\node_modules\npm\npmrc
+4 silly config load:file:C:\Users\lenovo\Documents\Codex\2026-06-09\build-a-complete-saas-application-called\.npmrc
+5 silly config load:file:C:\Users\lenovo\.npmrc
+6 silly config load:file:C:\Users\lenovo\AppData\Roaming\npm\etc\npmrc
+7 verbose title npm install
+8 verbose argv "install" "--cache" ".\\work\\npm-cache"
+9 verbose logfile logs-max:10 dir:C:\Users\lenovo\Documents\Codex\2026-06-09\build-a-complete-saas-application-called\work\npm-cache\_logs\2026-06-09T03_35_16_819Z-
+10 verbose logfile C:\Users\lenovo\Documents\Codex\2026-06-09\build-a-complete-saas-application-called\work\npm-cache\_logs\2026-06-09T03_35_16_819Z-debug-0.log
+11 silly logfile done cleaning log files
+12 silly packumentCache heap:2348810240 maxSize:587202560 maxEntrySize:293601280
+13 verbose shrinkwrap failed to load node_modules/.package-lock.json out of date, updated: node_modules
+14 silly idealTree buildDeps
+15 silly fetch manifest next@14.2.33
+16 silly packumentCache full:https://registry.npmjs.org/next cache-miss
+17 http fetch GET 200 https://registry.npmjs.org/next 1750ms (cache revalidated)
+18 silly packumentCache full:https://registry.npmjs.org/next set size:30685745 disposed:false
+19 silly fetch manifest @opentelemetry/api@^1.1.0
+20 silly packumentCache full:https://registry.npmjs.org/@opentelemetry%2fapi cache-miss
+21 http fetch GET 200 https://registry.npmjs.org/@opentelemetry%2fapi 361ms (cache revalidated)
+22 silly packumentCache full:https://registry.npmjs.org/@opentelemetry%2fapi set size:272967 disposed:false
+23 silly fetch manifest @playwright/test@^1.41.2
+24 silly packumentCache full:https://registry.npmjs.org/@playwright%2ftest cache-miss
+25 http fetch GET 200 https://registry.npmjs.org/@playwright%2ftest 323ms (cache revalidated)
+26 silly packumentCache full:https://registry.npmjs.org/@playwright%2ftest set size:9186945 disposed:false
+27 silly fetch manifest react@^18.3.1
+28 silly packumentCache full:https://registry.npmjs.org/react cache-miss
+29 http fetch GET 200 https://registry.npmjs.org/react 245ms (cache revalidated)
+30 silly packumentCache full:https://registry.npmjs.org/react set size:6693019 disposed:false
+31 silly fetch manifest react-dom@^18.3.1
+32 silly packumentCache full:https://registry.npmjs.org/react-dom cache-miss
+33 http fetch GET 200 https://registry.npmjs.org/react-dom 120ms (cache revalidated)
+34 silly packumentCache full:https://registry.npmjs.org/react-dom set size:8937624 disposed:false
+35 silly fetch manifest sass@^1.3.0
+36 silly packumentCache full:https://registry.npmjs.org/sass cache-miss
+37 http fetch GET 200 https://registry.npmjs.org/sass 181ms (cache revalidated)
+38 silly packumentCache full:https://registry.npmjs.org/sass set size:728345 disposed:false
+39 silly placeDep ROOT next@14.2.33 REPLACE for: anisek-ai-marketing-manager@1.0.0 want: 14.2.33
+40 silly fetch manifest @next/env@14.2.33
+41 silly packumentCache full:https://registry.npmjs.org/@next%2fenv cache-miss
+42 http fetch GET 200 https://registry.npmjs.org/@next%2fenv 110ms (cache revalidated)
+43 silly packumentCache full:https://registry.npmjs.org/@next%2fenv set size:7311611 disposed:false
+44 silly fetch manifest picomatch@^2.0.4
+45 silly packumentCache full:https://registry.npmjs.org/picomatch cache-miss
+46 http cache https://registry.npmjs.org/picomatch 30ms (cache hit)
+47 silly packumentCache full:https://registry.npmjs.org/picomatch set size:126376 disposed:false
+48 silly placeDep node_modules/anymatch picomatch@2.3.2 OK for: anymatch@3.1.3 want: ^2.0.4
+49 silly fetch manifest @esbuild/aix-ppc64@0.28.0
+50 silly packumentCache full:https://registry.npmjs.org/@esbuild%2faix-ppc64 cache-miss
+51 http cache https://registry.npmjs.org/@esbuild%2faix-ppc64 35ms (cache hit)
+52 silly packumentCache full:https://registry.npmjs.org/@esbuild%2faix-ppc64 set size:64314 disposed:false
+53 silly fetch manifest @esbuild/android-arm@0.28.0
+54 silly packumentCache full:https://registry.npmjs.org/@esbuild%2fandroid-arm cache-miss
+55 http cache https://registry.npmjs.org/@esbuild%2fandroid-arm 23ms (cache hit)
+56 silly packumentCache full:https://registry.npmjs.org/@esbuild%2fandroid-arm set size:221749 disposed:false
+57 silly fetch manifest @esbuild/android-arm64@0.28.0
+58 silly packumentCache full:https://registry.npmjs.org/@esbuild%2fandroid-arm64 cache-miss
+59 http cache https://registry.npmjs.org/@esbuild%2fandroid-arm64 101ms (cache hit)
+60 silly packumentCache full:https://registry.npmjs.org/@esbuild%2fandroid-arm64 set size:200684 disposed:false
+61 silly fetch manifest @esbuild/android-x64@0.28.0
+62 silly packumentCache full:https://registry.npmjs.org/@esbuild%2fandroid-x64 cache-miss
+63 http cache https://registry.npmjs.org/@esbuild%2fandroid-x64 53ms (cache hit)
+64 silly packumentCache full:https://registry.npmjs.org/@esbuild%2fandroid-x64 set size:195551 disposed:false
+65 silly fetch manifest @esbuild/darwin-arm64@0.28.0
+66 silly packumentCache full:https://registry.npmjs.org/@esbuild%2fdarwin-arm64 cache-miss
+67 http cache https://registry.npmjs.org/@esbuild%2fdarwin-arm64 22ms (cache hit)
+68 silly packumentCache full:https://registry.npmjs.org/@esbuild%2fdarwin-arm64 set size:197958 disposed:false
+69 silly fetch manifest @esbuild/darwin-x64@0.28.0
+70 silly packumentCache full:https://registry.npmjs.org/@esbuild%2fdarwin-x64 cache-miss
+71 http cache https://registry.npmjs.org/@esbuild%2fdarwin-x64 11ms (cache hit)
+72 silly packumentCache full:https://registry.npmjs.org/@esbuild%2fdarwin-x64 set size:196195 disposed:false
+73 silly fetch manifest @esbuild/freebsd-arm64@0.28.0
+74 silly packumentCache full:https://registry.npmjs.org/@esbuild%2ffreebsd-arm64 cache-miss
+75 http cache https://registry.npmjs.org/@esbuild%2ffreebsd-arm64 12ms (cache hit)
+76 silly packumentCache full:https://registry.npmjs.org/@esbuild%2ffreebsd-arm64 set size:198853 disposed:false
+77 silly fetch manifest @esbuild/freebsd-x64@0.28.0
+78 silly packumentCache full:https://registry.npmjs.org/@esbuild%2ffreebsd-x64 cache-miss
+79 http cache https://registry.npmjs.org/@esbuild%2ffreebsd-x64 13ms (cache hit)
+80 silly packumentCache full:https://registry.npmjs.org/@esbuild%2ffreebsd-x64 set size:197070 disposed:false
+81 silly fetch manifest @esbuild/linux-arm@0.28.0
+82 silly packumentCache full:https://registry.npmjs.org/@esbuild%2flinux-arm cache-miss
+83 http cache https://registry.npmjs.org/@esbuild%2flinux-arm 16ms (cache hit)
+84 silly packumentCache full:https://registry.npmjs.org/@esbuild%2flinux-arm set size:195140 disposed:false
+85 silly fetch manifest @esbuild/linux-arm64@0.28.0
+86 silly packumentCache full:https://registry.npmjs.org/@esbuild%2flinux-arm64 cache-miss
+87 http cache https://registry.npmjs.org/@esbuild%2flinux-arm64 13ms (cache hit)
+88 silly packumentCache full:https://registry.npmjs.org/@esbuild%2flinux-arm64 set size:197274 disposed:false
+89 silly fetch manifest @esbuild/linux-ia32@0.28.0
+90 silly packumentCache full:https://registry.npmjs.org/@esbuild%2flinux-ia32 cache-miss
+91 http cache https://registry.npmjs.org/@esbuild%2flinux-ia32 18ms (cache hit)
+92 silly packumentCache full:https://registry.npmjs.org/@esbuild%2flinux-ia32 set size:196150 disposed:false
+93 silly fetch manifest @esbuild/linux-loong64@0.28.0
+94 silly packumentCache full:https://registry.npmjs.org/@esbuild%2flinux-loong64 cache-miss
+95 http cache https://registry.npmjs.org/@esbuild%2flinux-loong64 27ms (cache hit)
+96 silly packumentCache full:https://registry.npmjs.org/@esbuild%2flinux-loong64 set size:252211 disposed:false
+97 silly fetch manifest @esbuild/linux-mips64el@0.28.0
+98 silly packumentCache full:https://registry.npmjs.org/@esbuild%2flinux-mips64el cache-miss
+99 http cache https://registry.npmjs.org/@esbuild%2flinux-mips64el 17ms (cache hit)
+100 silly packumentCache full:https://registry.npmjs.org/@esbuild%2flinux-mips64el set size:201062 disposed:false
+101 silly fetch manifest @esbuild/linux-ppc64@0.28.0
+102 silly packumentCache full:https://registry.npmjs.org/@esbuild%2flinux-ppc64 cache-miss
+103 http cache https://registry.npmjs.org/@esbuild%2flinux-ppc64 39ms (cache hit)
+104 silly packumentCache full:https://registry.npmjs.org/@esbuild%2flinux-ppc64 set size:199310 disposed:false
+105 silly fetch manifest @esbuild/linux-riscv64@0.28.0
+106 silly packumentCache full:https://registry.npmjs.org/@esbuild%2flinux-riscv64 cache-miss
+107 http cache https://registry.npmjs.org/@esbuild%2flinux-riscv64 15ms (cache hit)
+108 silly packumentCache full:https://registry.npmjs.org/@esbuild%2flinux-riscv64 set size:198981 disposed:false
+109 silly fetch manifest @esbuild/linux-s390x@0.28.0
+110 silly packumentCache full:https://registry.npmjs.org/@esbuild%2flinux-s390x cache-miss
+111 http cache https://registry.npmjs.org/@esbuild%2flinux-s390x 36ms (cache hit)
+112 silly packumentCache full:https://registry.npmjs.org/@esbuild%2flinux-s390x set size:198784 disposed:false
+113 silly fetch manifest @esbuild/linux-x64@0.28.0
+114 silly packumentCache full:https://registry.npmjs.org/@esbuild%2flinux-x64 cache-miss
+115 http cache https://registry.npmjs.org/@esbuild%2flinux-x64 35ms (cache hit)
+116 silly packumentCache full:https://registry.npmjs.org/@esbuild%2flinux-x64 set size:195479 disposed:false
+117 silly fetch manifest @esbuild/netbsd-arm64@0.28.0
+118 silly packumentCache full:https://registry.npmjs.org/@esbuild%2fnetbsd-arm64 cache-miss
+119 http cache https://registry.npmjs.org/@esbuild%2fnetbsd-arm64 23ms (cache hit)
+120 silly packumentCache full:https://registry.npmjs.org/@esbuild%2fnetbsd-arm64 set size:40794 disposed:false
+121 silly fetch manifest @esbuild/netbsd-x64@0.28.0
+122 silly packumentCache full:https://registry.npmjs.org/@esbuild%2fnetbsd-x64 cache-miss
+123 http cache https://registry.npmjs.org/@esbuild%2fnetbsd-x64 13ms (cache hit)
+124 silly packumentCache full:https://registry.npmjs.org/@esbuild%2fnetbsd-x64 set size:193883 disposed:false
+125 silly fetch manifest @esbuild/openbsd-arm64@0.28.0
+126 silly packumentCache full:https://registry.npmjs.org/@esbuild%2fopenbsd-arm64 cache-miss
+127 http cache https://registry.npmjs.org/@esbuild%2fopenbsd-arm64 11ms (cache hit)
+128 silly packumentCache full:https://registry.npmjs.org/@esbuild%2fopenbsd-arm64 set size:46111 disposed:false
+129 silly fetch manifest @esbuild/openbsd-x64@0.28.0
+130 silly packumentCache full:https://registry.npmjs.org/@esbuild%2fopenbsd-x64 cache-miss
+131 http cache https://registry.npmjs.org/@esbuild%2fopenbsd-x64 12ms (cache hit)
+132 silly packumentCache full:https://registry.npmjs.org/@esbuild%2fopenbsd-x64 set size:197080 disposed:false
+133 silly fetch manifest @esbuild/openharmony-arm64@0.28.0
+134 silly packumentCache full:https://registry.npmjs.org/@esbuild%2fopenharmony-arm64 cache-miss
+135 http cache https://registry.npmjs.org/@esbuild%2fopenharmony-arm64 13ms (cache hit)
+136 silly packumentCache full:https://registry.npmjs.org/@esbuild%2fopenharmony-arm64 set size:29494 disposed:false
+137 silly fetch manifest @esbuild/sunos-x64@0.28.0
+138 silly packumentCache full:https://registry.npmjs.org/@esbuild%2fsunos-x64 cache-miss
+139 http cache https://registry.npmjs.org/@esbuild%2fsunos-x64 14ms (cache hit)
+140 silly packumentCache full:https://registry.npmjs.org/@esbuild%2fsunos-x64 set size:195721 disposed:false
+141 silly fetch manifest @esbuild/win32-arm64@0.28.0
+142 silly packumentCache full:https://registry.npmjs.org/@esbuild%2fwin32-arm64 cache-miss
+143 http cache https://registry.npmjs.org/@esbuild%2fwin32-arm64 13ms (cache hit)
+144 silly packumentCache full:https://registry.npmjs.org/@esbuild%2fwin32-arm64 set size:197504 disposed:false
+145 silly fetch manifest @esbuild/win32-ia32@0.28.0
+146 silly packumentCache full:https://registry.npmjs.org/@esbuild%2fwin32-ia32 cache-miss
+147 http cache https://registry.npmjs.org/@esbuild%2fwin32-ia32 46ms (cache hit)
+148 silly packumentCache full:https://registry.npmjs.org/@esbuild%2fwin32-ia32 set size:196374 disposed:false
+149 silly fetch manifest @esbuild/win32-x64@0.28.0
+150 silly packumentCache full:https://registry.npmjs.org/@esbuild%2fwin32-x64 cache-miss
+151 http cache https://registry.npmjs.org/@esbuild%2fwin32-x64 76ms (cache hit)
+152 silly packumentCache full:https://registry.npmjs.org/@esbuild%2fwin32-x64 set size:194073 disposed:false
+153 silly placeDep ROOT @esbuild/aix-ppc64@0.28.0 OK for: esbuild@0.28.0 want: 0.28.0
+154 silly placeDep ROOT @esbuild/android-arm@0.28.0 OK for: esbuild@0.28.0 want: 0.28.0
+155 silly placeDep ROOT @esbuild/android-arm64@0.28.0 OK for: esbuild@0.28.0 want: 0.28.0
+156 silly placeDep ROOT @esbuild/android-x64@0.28.0 OK for: esbuild@0.28.0 want: 0.28.0
+157 silly placeDep ROOT @esbuild/darwin-arm64@0.28.0 OK for: esbuild@0.28.0 want: 0.28.0
+158 silly placeDep ROOT @esbuild/darwin-x64@0.28.0 OK for: esbuild@0.28.0 want: 0.28.0
+159 silly placeDep ROOT @esbuild/freebsd-arm64@0.28.0 OK for: esbuild@0.28.0 want: 0.28.0
+160 silly placeDep ROOT @esbuild/freebsd-x64@0.28.0 OK for: esbuild@0.28.0 want: 0.28.0
+161 silly placeDep ROOT @esbuild/linux-arm@0.28.0 OK for: esbuild@0.28.0 want: 0.28.0
+162 silly placeDep ROOT @esbuild/linux-arm64@0.28.0 OK for: esbuild@0.28.0 want: 0.28.0
+163 silly placeDep ROOT @esbuild/linux-ia32@0.28.0 OK for: esbuild@0.28.0 want: 0.28.0
+164 silly placeDep ROOT @esbuild/linux-loong64@0.28.0 OK for: esbuild@0.28.0 want: 0.28.0
+165 silly placeDep ROOT @esbuild/linux-mips64el@0.28.0 OK for: esbuild@0.28.0 want: 0.28.0
+166 silly placeDep ROOT @esbuild/linux-ppc64@0.28.0 OK for: esbuild@0.28.0 want: 0.28.0
+167 silly placeDep ROOT @esbuild/linux-riscv64@0.28.0 OK for: esbuild@0.28.0 want: 0.28.0
+168 silly placeDep ROOT @esbuild/linux-s390x@0.28.0 OK for: esbuild@0.28.0 want: 0.28.0
+169 silly placeDep ROOT @esbuild/linux-x64@0.28.0 OK for: esbuild@0.28.0 want: 0.28.0
+170 silly placeDep ROOT @esbuild/netbsd-arm64@0.28.0 OK for: esbuild@0.28.0 want: 0.28.0
+171 silly placeDep ROOT @esbuild/netbsd-x64@0.28.0 OK for: esbuild@0.28.0 want: 0.28.0
+172 silly placeDep ROOT @esbuild/openbsd-arm64@0.28.0 OK for: esbuild@0.28.0 want: 0.28.0
+173 silly placeDep ROOT @esbuild/openbsd-x64@0.28.0 OK for: esbuild@0.28.0 want: 0.28.0
+174 silly placeDep ROOT @esbuild/openharmony-arm64@0.28.0 OK for: esbuild@0.28.0 want: 0.28.0
+175 silly placeDep ROOT @esbuild/sunos-x64@0.28.0 OK for: esbuild@0.28.0 want: 0.28.0
+176 silly placeDep ROOT @esbuild/win32-arm64@0.28.0 OK for: esbuild@0.28.0 want: 0.28.0
+177 silly placeDep ROOT @esbuild/win32-ia32@0.28.0 OK for: esbuild@0.28.0 want: 0.28.0
+178 silly placeDep node_modules/esbuild @esbuild/win32-x64@0.28.0 OK for: esbuild@0.28.0 want: 0.28.0
+179 silly fetch manifest call-bound@^1.0.3
+180 silly packumentCache full:https://registry.npmjs.org/call-bound cache-miss
+181 http cache https://registry.npmjs.org/call-bound 21ms (cache hit)
+182 silly packumentCache full:https://registry.npmjs.org/call-bound set size:15317 disposed:false
+183 silly placeDep node_modules/is-finalizationregistry call-bound@1.0.4 OK for: is-finalizationregistry@1.1.1 want: ^1.0.3
+184 silly fetch manifest call-bind-apply-helpers@^1.0.2
+185 silly packumentCache full:https://registry.npmjs.org/call-bind-apply-helpers cache-miss
+186 silly fetch manifest get-intrinsic@^1.3.0
+187 silly packumentCache full:https://registry.npmjs.org/get-intrinsic cache-miss
+188 http cache https://registry.npmjs.org/call-bind-apply-helpers 23ms (cache hit)
+189 silly packumentCache full:https://registry.npmjs.org/call-bind-apply-helpers set size:12744 disposed:false
+190 http cache https://registry.npmjs.org/get-intrinsic 25ms (cache hit)
+191 silly packumentCache full:https://registry.npmjs.org/get-intrinsic set size:60985 disposed:false
+192 silly fetch manifest has-tostringtag@^1.0.2
+193 silly packumentCache full:https://registry.npmjs.org/has-tostringtag cache-miss
+194 http cache https://registry.npmjs.org/has-tostringtag 36ms (cache hit)
+195 silly packumentCache full:https://registry.npmjs.org/has-tostringtag set size:13945 disposed:false
+196 silly placeDep node_modules/is-number-object call-bound@1.0.4 OK for: is-number-object@1.1.1 want: ^1.0.3
+197 silly placeDep node_modules/is-number-object has-tostringtag@1.0.2 OK for: is-number-object@1.1.1 want: ^1.0.2
+198 silly fetch manifest has-symbols@^1.0.3
+199 silly packumentCache full:https://registry.npmjs.org/has-symbols cache-miss
+200 http cache https://registry.npmjs.org/has-symbols 15ms (cache hit)
+201 silly packumentCache full:https://registry.npmjs.org/has-symbols set size:21550 disposed:false
+202 silly fetch manifest braces@^3.0.3
+203 silly packumentCache full:https://registry.npmjs.org/braces cache-miss
+204 http cache https://registry.npmjs.org/braces 25ms (cache hit)
+205 silly packumentCache full:https://registry.npmjs.org/braces set size:114529 disposed:false
+206 silly fetch manifest picomatch@^2.3.1
+207 silly packumentCache full:https://registry.npmjs.org/picomatch cache-hit
+208 silly placeDep node_modules/micromatch braces@3.0.3 OK for: micromatch@4.0.8 want: ^3.0.3
+209 silly placeDep node_modules/micromatch picomatch@2.3.2 OK for: micromatch@4.0.8 want: ^2.3.1
+210 silly placeDep ROOT @next/env@14.2.33 OK for: next@14.2.33 want: 14.2.33
+211 silly fetch manifest picomatch@^2.2.1
+212 silly packumentCache full:https://registry.npmjs.org/picomatch cache-hit
+213 silly placeDep node_modules/readdirp picomatch@2.3.2 OK for: readdirp@3.6.0 want: ^2.2.1
+214 silly fetch manifest call-bound@^1.0.2
+215 silly packumentCache full:https://registry.npmjs.org/call-bound cache-hit
+216 silly fetch manifest function.prototype.name@^1.1.6
+217 silly packumentCache full:https://registry.npmjs.org/function.prototype.name cache-miss
+218 http cache https://registry.npmjs.org/function.prototype.name 29ms (cache hit)
+219 silly packumentCache full:https://registry.npmjs.org/function.prototype.name set size:44756 disposed:false
+220 silly fetch manifest is-async-function@^2.0.0
+221 silly packumentCache full:https://registry.npmjs.org/is-async-function cache-miss
+222 http cache https://registry.npmjs.org/is-async-function 44ms (cache hit)
+223 silly packumentCache full:https://registry.npmjs.org/is-async-function set size:51614 disposed:false
+224 silly fetch manifest is-date-object@^1.1.0
+225 silly packumentCache full:https://registry.npmjs.org/is-date-object cache-miss
+226 http cache https://registry.npmjs.org/is-date-object 18ms (cache hit)
+227 silly packumentCache full:https://registry.npmjs.org/is-date-object set size:25050 disposed:false
+228 silly fetch manifest is-generator-function@^1.0.10
+229 silly packumentCache full:https://registry.npmjs.org/is-generator-function cache-miss
+230 http cache https://registry.npmjs.org/is-generator-function 16ms (cache hit)
+231 silly packumentCache full:https://registry.npmjs.org/is-generator-function set size:44643 disposed:false
+232 silly fetch manifest is-regex@^1.2.1
+233 silly packumentCache full:https://registry.npmjs.org/is-regex cache-miss
+234 http cache https://registry.npmjs.org/is-regex 11ms (cache hit)
+235 silly packumentCache full:https://registry.npmjs.org/is-regex set size:42924 disposed:false
+236 silly fetch manifest is-weakref@^1.0.2
+237 silly packumentCache full:https://registry.npmjs.org/is-weakref cache-miss
+238 http cache https://registry.npmjs.org/is-weakref 11ms (cache hit)
+239 silly packumentCache full:https://registry.npmjs.org/is-weakref set size:18473 disposed:false
+240 silly fetch manifest isarray@^2.0.5
+241 silly packumentCache full:https://registry.npmjs.org/isarray cache-miss
+242 http cache https://registry.npmjs.org/isarray 10ms (cache hit)
+243 silly packumentCache full:https://registry.npmjs.org/isarray set size:17392 disposed:false
+244 silly fetch manifest which-boxed-primitive@^1.1.0
+245 silly packumentCache full:https://registry.npmjs.org/which-boxed-primitive cache-miss
+246 http cache https://registry.npmjs.org/which-boxed-primitive 14ms (cache hit)
+247 silly packumentCache full:https://registry.npmjs.org/which-boxed-primitive set size:19407 disposed:false
+248 silly fetch manifest which-collection@^1.0.2
+249 silly packumentCache full:https://registry.npmjs.org/which-collection cache-miss
+250 http cache https://registry.npmjs.org/which-collection 31ms (cache hit)
+251 silly packumentCache full:https://registry.npmjs.org/which-collection set size:13607 disposed:false
+252 silly fetch manifest which-typed-array@^1.1.16
+253 silly packumentCache full:https://registry.npmjs.org/which-typed-array cache-miss
+254 http cache https://registry.npmjs.org/which-typed-array 23ms (cache hit)
+255 silly packumentCache full:https://registry.npmjs.org/which-typed-array set size:101551 disposed:false
+256 silly placeDep node_modules/which-builtin-type call-bound@1.0.4 OK for: which-builtin-type@1.2.1 want: ^1.0.2
+257 silly placeDep node_modules/which-builtin-type function.prototype.name@1.1.8 OK for: which-builtin-type@1.2.1 want: ^1.1.6
+258 silly placeDep node_modules/which-builtin-type has-tostringtag@1.0.2 OK for: which-builtin-type@1.2.1 want: ^1.0.2
+259 silly placeDep node_modules/which-builtin-type is-async-function@2.1.1 OK for: which-builtin-type@1.2.1 want: ^2.0.0
+260 silly placeDep node_modules/which-builtin-type is-date-object@1.1.0 OK for: which-builtin-type@1.2.1 want: ^1.1.0
+261 silly placeDep node_modules/which-builtin-type is-generator-function@1.1.2 OK for: which-builtin-type@1.2.1 want: ^1.0.10
+262 silly placeDep node_modules/which-builtin-type is-regex@1.2.1 OK for: which-builtin-type@1.2.1 want: ^1.2.1
+263 silly placeDep node_modules/which-builtin-type is-weakref@1.1.1 OK for: which-builtin-type@1.2.1 want: ^1.0.2
+264 silly placeDep node_modules/which-builtin-type isarray@2.0.5 REPLACE for: which-builtin-type@1.2.1 want: ^2.0.5
+265 silly placeDep node_modules/which-builtin-type which-boxed-primitive@1.1.1 OK for: which-builtin-type@1.2.1 want: ^1.1.0
+266 silly placeDep node_modules/which-builtin-type which-collection@1.0.2 OK for: which-builtin-type@1.2.1 want: ^1.0.2
+267 silly placeDep node_modules/which-builtin-type which-typed-array@1.1.22 OK for: which-builtin-type@1.2.1 want: ^1.1.16
+268 silly fetch manifest call-bind@^1.0.8
+269 silly packumentCache full:https://registry.npmjs.org/call-bind cache-miss
+270 silly fetch manifest define-properties@^1.2.1
+271 silly packumentCache full:https://registry.npmjs.org/define-properties cache-miss
+272 silly fetch manifest functions-have-names@^1.2.3
+273 silly packumentCache full:https://registry.npmjs.org/functions-have-names cache-miss
+274 silly fetch manifest hasown@^2.0.2
+275 silly packumentCache full:https://registry.npmjs.org/hasown cache-miss
+276 silly fetch manifest is-callable@^1.2.7
+277 silly packumentCache full:https://registry.npmjs.org/is-callable cache-miss
+278 silly fetch manifest async-function@^1.0.0
+279 silly packumentCache full:https://registry.npmjs.org/async-function cache-miss
+280 silly fetch manifest get-proto@^1.0.1
+281 silly packumentCache full:https://registry.npmjs.org/get-proto cache-miss
+282 http cache https://registry.npmjs.org/functions-have-names 95ms (cache hit)
+283 silly packumentCache full:https://registry.npmjs.org/functions-have-names set size:24196 disposed:false
+284 silly fetch manifest safe-regex-test@^1.1.0
+285 silly packumentCache full:https://registry.npmjs.org/safe-regex-test cache-miss
+286 http cache https://registry.npmjs.org/hasown 97ms (cache hit)
+287 silly packumentCache full:https://registry.npmjs.org/hasown set size:18361 disposed:false
+288 silly fetch manifest generator-function@^2.0.0
+289 silly packumentCache full:https://registry.npmjs.org/generator-function cache-miss
+290 http cache https://registry.npmjs.org/async-function 78ms (cache hit)
+291 silly packumentCache full:https://registry.npmjs.org/async-function set size:7150 disposed:false
+292 silly fetch manifest get-proto@^1.0.1
+293 silly packumentCache full:https://registry.npmjs.org/get-proto cache-miss
+294 http cache https://registry.npmjs.org/call-bind 119ms (cache hit)
+295 silly packumentCache full:https://registry.npmjs.org/call-bind set size:32985 disposed:false
+296 silly fetch manifest safe-regex-test@^1.1.0
+297 silly packumentCache full:https://registry.npmjs.org/safe-regex-test cache-miss
+298 http cache https://registry.npmjs.org/is-callable 106ms (cache hit)
+299 silly packumentCache full:https://registry.npmjs.org/is-callable set size:66606 disposed:false
+300 silly fetch manifest gopd@^1.2.0
+301 silly packumentCache full:https://registry.npmjs.org/gopd cache-miss
+302 http cache https://registry.npmjs.org/define-properties 119ms (cache hit)
+303 silly packumentCache full:https://registry.npmjs.org/define-properties set size:31491 disposed:false
+304 silly fetch manifest is-boolean-object@^1.2.1
+305 silly packumentCache full:https://registry.npmjs.org/is-boolean-object cache-miss
+306 http cache https://registry.npmjs.org/get-proto 88ms (cache hit)
+307 silly packumentCache full:https://registry.npmjs.org/get-proto set size:8300 disposed:false
+308 silly fetch manifest is-string@^1.1.1
+309 silly packumentCache full:https://registry.npmjs.org/is-string cache-miss
+310 http cache https://registry.npmjs.org/safe-regex-test 40ms (cache hit)
+311 silly packumentCache full:https://registry.npmjs.org/safe-regex-test set size:17412 disposed:false
+312 silly fetch manifest is-symbol@^1.1.1
+313 silly packumentCache full:https://registry.npmjs.org/is-symbol cache-miss
+314 http cache https://registry.npmjs.org/generator-function 51ms (cache hit)
+315 silly packumentCache full:https://registry.npmjs.org/generator-function set size:10401 disposed:false
+316 silly fetch manifest is-map@^2.0.3
+317 silly packumentCache full:https://registry.npmjs.org/is-map cache-miss
+318 http cache https://registry.npmjs.org/safe-regex-test 59ms (cache hit)
+319 silly packumentCache full:https://registry.npmjs.org/safe-regex-test set size:17412 disposed:false
+320 silly packumentCache full:https://registry.npmjs.org/safe-regex-test dispose
+321 silly fetch manifest is-set@^2.0.3
+322 silly packumentCache full:https://registry.npmjs.org/is-set cache-miss
+323 http cache https://registry.npmjs.org/get-proto 55ms (cache hit)
+324 silly packumentCache full:https://registry.npmjs.org/get-proto set size:8300 disposed:false
+325 silly packumentCache full:https://registry.npmjs.org/get-proto dispose
+326 silly fetch manifest is-weakmap@^2.0.2
+327 silly packumentCache full:https://registry.npmjs.org/is-weakmap cache-miss
+328 http cache https://registry.npmjs.org/is-boolean-object 47ms (cache hit)
+329 silly packumentCache full:https://registry.npmjs.org/is-boolean-object set size:31341 disposed:false
+330 silly fetch manifest is-weakset@^2.0.3
+331 silly packumentCache full:https://registry.npmjs.org/is-weakset cache-miss
+332 http cache https://registry.npmjs.org/gopd 95ms (cache hit)
+333 silly packumentCache full:https://registry.npmjs.org/gopd set size:11458 disposed:false
+334 silly fetch manifest for-each@^0.3.5
+335 silly packumentCache full:https://registry.npmjs.org/for-each cache-miss
+336 http cache https://registry.npmjs.org/is-string 101ms (cache hit)
+337 silly packumentCache full:https://registry.npmjs.org/is-string set size:29636 disposed:false
+338 silly fetch manifest call-bind@^1.0.9
+339 silly packumentCache full:https://registry.npmjs.org/call-bind cache-hit
+340 silly fetch manifest available-typed-arrays@^1.0.7
+341 silly packumentCache full:https://registry.npmjs.org/available-typed-arrays cache-miss
+342 http cache https://registry.npmjs.org/is-weakmap 243ms (cache hit)
+343 silly packumentCache full:https://registry.npmjs.org/is-weakmap set size:15163 disposed:false
+344 http cache https://registry.npmjs.org/is-symbol 256ms (cache hit)
+345 silly packumentCache full:https://registry.npmjs.org/is-symbol set size:22675 disposed:false
+346 http cache https://registry.npmjs.org/is-weakset 239ms (cache hit)
+347 silly packumentCache full:https://registry.npmjs.org/is-weakset set size:21965 disposed:false
+348 http cache https://registry.npmjs.org/is-set 253ms (cache hit)
+349 silly packumentCache full:https://registry.npmjs.org/is-set set size:16614 disposed:false
+350 http cache https://registry.npmjs.org/for-each 194ms (cache hit)
+351 silly packumentCache full:https://registry.npmjs.org/for-each set size:14327 disposed:false
+352 http cache https://registry.npmjs.org/is-map 259ms (cache hit)
+353 silly packumentCache full:https://registry.npmjs.org/is-map set size:18079 disposed:false
+354 http cache https://registry.npmjs.org/available-typed-arrays 190ms (cache hit)
+355 silly packumentCache full:https://registry.npmjs.org/available-typed-arrays set size:31390 disposed:false
+356 silly placeDep ROOT call-bind-apply-helpers@1.0.2 OK for: call-bound@1.0.4 want: ^1.0.2
+357 silly placeDep ROOT get-intrinsic@1.3.0 OK for: call-bound@1.0.4 want: ^1.3.0
+358 silly fetch manifest es-errors@^1.3.0
+359 silly packumentCache full:https://registry.npmjs.org/es-errors cache-miss
+360 silly fetch manifest function-bind@^1.1.2
+361 silly packumentCache full:https://registry.npmjs.org/function-bind cache-miss
+362 silly fetch manifest es-errors@^1.3.0
+363 silly packumentCache full:https://registry.npmjs.org/es-errors cache-miss
+364 silly fetch manifest has-symbols@^1.1.0
+365 silly packumentCache full:https://registry.npmjs.org/has-symbols cache-hit
+366 silly fetch manifest function-bind@^1.1.2
+367 silly packumentCache full:https://registry.npmjs.org/function-bind cache-miss
+368 silly fetch manifest es-object-atoms@^1.1.1
+369 silly packumentCache full:https://registry.npmjs.org/es-object-atoms cache-miss
+370 silly fetch manifest math-intrinsics@^1.1.0
+371 silly packumentCache full:https://registry.npmjs.org/math-intrinsics cache-miss
+372 silly fetch manifest es-define-property@^1.0.1
+373 silly packumentCache full:https://registry.npmjs.org/es-define-property cache-miss
+374 http cache https://registry.npmjs.org/function-bind 26ms (cache hit)
+375 silly packumentCache full:https://registry.npmjs.org/function-bind set size:15733 disposed:false
+376 http cache https://registry.npmjs.org/es-errors 31ms (cache hit)
+377 silly packumentCache full:https://registry.npmjs.org/es-errors set size:16918 disposed:false
+378 http cache https://registry.npmjs.org/es-errors 34ms (cache hit)
+379 silly packumentCache full:https://registry.npmjs.org/es-errors set size:16918 disposed:false
+380 silly packumentCache full:https://registry.npmjs.org/es-errors dispose
+381 http cache https://registry.npmjs.org/function-bind 35ms (cache hit)
+382 silly packumentCache full:https://registry.npmjs.org/function-bind set size:15733 disposed:false
+383 silly packumentCache full:https://registry.npmjs.org/function-bind dispose
+384 http cache https://registry.npmjs.org/math-intrinsics 32ms (cache hit)
+385 silly packumentCache full:https://registry.npmjs.org/math-intrinsics set size:9265 disposed:false
+386 http cache https://registry.npmjs.org/es-object-atoms 34ms (cache hit)
+387 silly packumentCache full:https://registry.npmjs.org/es-object-atoms set size:18278 disposed:false
+388 http cache https://registry.npmjs.org/es-define-property 34ms (cache hit)
+389 silly packumentCache full:https://registry.npmjs.org/es-define-property set size:8542 disposed:false
+390 silly placeDep ROOT es-errors@1.3.0 OK for: call-bind-apply-helpers@1.0.2 want: ^1.3.0
+391 silly placeDep ROOT function-bind@1.1.2 OK for: call-bind-apply-helpers@1.0.2 want: ^1.1.2
+392 silly placeDep ROOT es-define-property@1.0.1 OK for: get-intrinsic@1.3.0 want: ^1.0.1
+393 silly placeDep ROOT es-object-atoms@1.1.2 OK for: get-intrinsic@1.3.0 want: ^1.1.1
+394 silly placeDep ROOT get-proto@1.0.1 OK for: get-intrinsic@1.3.0 want: ^1.0.1
+395 silly placeDep ROOT gopd@1.2.0 OK for: get-intrinsic@1.3.0 want: ^1.2.0
+396 silly placeDep ROOT has-symbols@1.1.0 OK for: get-intrinsic@1.3.0 want: ^1.1.0
+397 silly placeDep ROOT hasown@2.0.4 OK for: get-intrinsic@1.3.0 want: ^2.0.2
+398 silly placeDep ROOT math-intrinsics@1.1.0 OK for: get-intrinsic@1.3.0 want: ^1.1.0
+399 silly fetch manifest dunder-proto@^1.0.1
+400 silly packumentCache full:https://registry.npmjs.org/dunder-proto cache-miss
+401 http cache https://registry.npmjs.org/dunder-proto 18ms (cache hit)
+402 silly packumentCache full:https://registry.npmjs.org/dunder-proto set size:8256 disposed:false
+403 silly placeDep ROOT dunder-proto@1.0.1 OK for: get-proto@1.0.1 want: ^1.0.1
+404 silly placeDep ROOT call-bind@1.0.9 OK for: function.prototype.name@1.1.8 want: ^1.0.8
+405 silly placeDep ROOT define-properties@1.2.1 OK for: function.prototype.name@1.1.8 want: ^1.2.1
+406 silly placeDep ROOT functions-have-names@1.2.3 OK for: function.prototype.name@1.1.8 want: ^1.2.3
+407 silly placeDep ROOT is-callable@1.2.7 OK for: function.prototype.name@1.1.8 want: ^1.2.7
+408 silly fetch manifest set-function-length@^1.2.2
+409 silly packumentCache full:https://registry.npmjs.org/set-function-length cache-miss
+410 silly fetch manifest define-data-property@^1.0.1
+411 silly packumentCache full:https://registry.npmjs.org/define-data-property cache-miss
+412 silly fetch manifest has-property-descriptors@^1.0.0
+413 silly packumentCache full:https://registry.npmjs.org/has-property-descriptors cache-miss
+414 silly fetch manifest object-keys@^1.1.1
+415 silly packumentCache full:https://registry.npmjs.org/object-keys cache-miss
+416 http cache https://registry.npmjs.org/has-property-descriptors 83ms (cache hit)
+417 silly packumentCache full:https://registry.npmjs.org/has-property-descriptors set size:12452 disposed:false
+418 http cache https://registry.npmjs.org/set-function-length 112ms (cache hit)
+419 silly packumentCache full:https://registry.npmjs.org/set-function-length set size:24261 disposed:false
+420 http cache https://registry.npmjs.org/define-data-property 113ms (cache hit)
+421 silly packumentCache full:https://registry.npmjs.org/define-data-property set size:28048 disposed:false
+422 http cache https://registry.npmjs.org/object-keys 144ms (cache hit)
+423 silly packumentCache full:https://registry.npmjs.org/object-keys set size:67744 disposed:false
+424 silly placeDep ROOT set-function-length@1.2.2 OK for: call-bind@1.0.9 want: ^1.2.2
+425 silly fetch manifest define-data-property@^1.1.4
+426 silly packumentCache full:https://registry.npmjs.org/define-data-property cache-hit
+427 silly fetch manifest has-property-descriptors@^1.0.2
+428 silly packumentCache full:https://registry.npmjs.org/has-property-descriptors cache-hit
+429 silly placeDep ROOT define-data-property@1.1.4 OK for: define-properties@1.2.1 want: ^1.0.1
+430 silly placeDep ROOT has-property-descriptors@1.0.2 OK for: define-properties@1.2.1 want: ^1.0.0
+431 silly placeDep ROOT object-keys@1.1.1 OK for: define-properties@1.2.1 want: ^1.1.1
+432 silly placeDep ROOT async-function@1.0.0 OK for: is-async-function@2.1.1 want: ^1.0.0
+433 silly placeDep ROOT safe-regex-test@1.1.0 OK for: is-async-function@2.1.1 want: ^1.1.0
+434 silly placeDep node_modules/safe-regex-test call-bound@1.0.4 OK for: safe-regex-test@1.1.0 want: ^1.0.2
+435 silly placeDep node_modules/safe-regex-test is-regex@1.2.1 OK for: safe-regex-test@1.1.0 want: ^1.2.1
+436 silly placeDep node_modules/safe-regex-test has-tostringtag@1.0.2 OK for: is-regex@1.2.1 want: ^1.0.2
+437 silly placeDep ROOT generator-function@2.0.1 OK for: is-generator-function@1.1.2 want: ^2.0.0
+438 silly placeDep ROOT is-boolean-object@1.2.2 OK for: which-boxed-primitive@1.1.1 want: ^1.2.1
+439 silly placeDep ROOT is-string@1.1.1 OK for: which-boxed-primitive@1.1.1 want: ^1.1.1
+440 silly placeDep ROOT is-symbol@1.1.1 OK for: which-boxed-primitive@1.1.1 want: ^1.1.1
+441 silly placeDep node_modules/is-boolean-object call-bound@1.0.4 OK for: is-boolean-object@1.2.2 want: ^1.0.3
+442 silly placeDep node_modules/is-boolean-object has-tostringtag@1.0.2 OK for: is-boolean-object@1.2.2 want: ^1.0.2
+443 silly placeDep node_modules/is-string call-bound@1.0.4 OK for: is-string@1.1.1 want: ^1.0.3
+444 silly placeDep node_modules/is-string has-tostringtag@1.0.2 OK for: is-string@1.1.1 want: ^1.0.2
+445 silly placeDep node_modules/is-symbol call-bound@1.0.4 OK for: is-symbol@1.1.1 want: ^1.0.2
+446 silly placeDep ROOT is-map@2.0.3 OK for: which-collection@1.0.2 want: ^2.0.3
+447 silly placeDep ROOT is-set@2.0.3 OK for: which-collection@1.0.2 want: ^2.0.3
+448 silly placeDep ROOT is-weakmap@2.0.2 OK for: which-collection@1.0.2 want: ^2.0.2
+449 silly placeDep ROOT is-weakset@2.0.4 OK for: which-collection@1.0.2 want: ^2.0.3
+450 silly placeDep node_modules/is-weakset call-bound@1.0.4 OK for: is-weakset@2.0.4 want: ^1.0.3
+451 silly placeDep ROOT available-typed-arrays@1.0.7 OK for: which-typed-array@1.1.22 want: ^1.0.7
+452 silly placeDep ROOT for-each@0.3.5 OK for: which-typed-array@1.1.22 want: ^0.3.5
+453 silly fetch manifest possible-typed-array-names@^1.0.0
+454 silly packumentCache full:https://registry.npmjs.org/possible-typed-array-names cache-miss
+455 http cache https://registry.npmjs.org/possible-typed-array-names 52ms (cache hit)
+456 silly packumentCache full:https://registry.npmjs.org/possible-typed-array-names set size:9167 disposed:false
+457 silly placeDep ROOT possible-typed-array-names@1.1.0 OK for: available-typed-arrays@1.0.7 want: ^1.0.0
+458 silly reify mark retired [
+458 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\braces'
+458 silly reify ]
+459 silly reify mark retired [
+459 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\call-bound'
+459 silly reify ]
+460 silly reify mark retired [
+460 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\function.prototype.name'
+460 silly reify ]
+461 silly reify mark retired [
+461 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\has-tostringtag'
+461 silly reify ]
+462 silly reify mark retired [
+462 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\is-async-function'
+462 silly reify ]
+463 silly reify mark retired [
+463 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\is-date-object'
+463 silly reify ]
+464 silly reify mark retired [
+464 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\is-generator-function'
+464 silly reify ]
+465 silly reify mark retired [
+465 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\is-regex'
+465 silly reify ]
+466 silly reify mark retired [
+466 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\is-weakref'
+466 silly reify ]
+467 silly reify mark retired [
+467 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\picomatch'
+467 silly reify ]
+468 silly reify mark retired [
+468 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\which-boxed-primitive'
+468 silly reify ]
+469 silly reify mark retired [
+469 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\which-collection'
+469 silly reify ]
+470 silly reify mark retired [
+470 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\which-typed-array'
+470 silly reify ]
+471 silly reify mark retired [
+471 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\@esbuild\\win32-x64'
+471 silly reify ]
+472 silly reify mark retired [
+472 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-import-resolver-node\\node_modules\\available-typed-arrays'
+472 silly reify ]
+473 silly reify mark retired [
+473 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-import-resolver-node\\node_modules\\call-bind'
+473 silly reify ]
+474 silly reify mark retired [
+474 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-import-resolver-node\\node_modules\\call-bind-apply-helpers'
+474 silly reify ]
+475 silly reify mark retired [
+475 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-import-resolver-node\\node_modules\\define-data-property'
+475 silly reify ]
+476 silly reify mark retired [
+476 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-import-resolver-node\\node_modules\\define-properties'
+476 silly reify ]
+477 silly reify mark retired [
+477 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-import-resolver-node\\node_modules\\dunder-proto'
+477 silly reify ]
+478 silly reify mark retired [
+478 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-import-resolver-node\\node_modules\\es-define-property'
+478 silly reify ]
+479 silly reify mark retired [
+479 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-import-resolver-node\\node_modules\\es-errors'
+479 silly reify ]
+480 silly reify mark retired [
+480 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-import-resolver-node\\node_modules\\es-object-atoms'
+480 silly reify ]
+481 silly reify mark retired [
+481 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-import-resolver-node\\node_modules\\for-each'
+481 silly reify ]
+482 silly reify mark retired [
+482 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-import-resolver-node\\node_modules\\function-bind'
+482 silly reify ]
+483 silly reify mark retired [
+483 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-import-resolver-node\\node_modules\\functions-have-names'
+483 silly reify ]
+484 silly reify mark retired [
+484 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-import-resolver-node\\node_modules\\get-intrinsic'
+484 silly reify ]
+485 silly reify mark retired [
+485 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-import-resolver-node\\node_modules\\get-proto'
+485 silly reify ]
+486 silly reify mark retired [
+486 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-import-resolver-node\\node_modules\\has-property-descriptors'
+486 silly reify ]
+487 silly reify mark retired [
+487 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-import-resolver-node\\node_modules\\gopd'
+487 silly reify ]
+488 silly reify mark retired [
+488 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-import-resolver-node\\node_modules\\has-symbols'
+488 silly reify ]
+489 silly reify mark retired [
+489 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-import-resolver-node\\node_modules\\hasown'
+489 silly reify ]
+490 silly reify mark retired [
+490 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-import-resolver-node\\node_modules\\is-callable'
+490 silly reify ]
+491 silly reify mark retired [
+491 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-import-resolver-node\\node_modules\\is-boolean-object'
+491 silly reify ]
+492 silly reify mark retired [
+492 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-import-resolver-node\\node_modules\\is-set'
+492 silly reify ]
+493 silly reify mark retired [
+493 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-import-resolver-node\\node_modules\\is-symbol'
+493 silly reify ]
+494 silly reify mark retired [
+494 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-import-resolver-node\\node_modules\\is-string'
+494 silly reify ]
+495 silly reify mark retired [
+495 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-import-resolver-node\\node_modules\\math-intrinsics'
+495 silly reify ]
+496 silly reify mark retired [
+496 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-import-resolver-node\\node_modules\\object-keys'
+496 silly reify ]
+497 silly reify mark retired [
+497 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-import-resolver-node\\node_modules\\possible-typed-array-names'
+497 silly reify ]
+498 silly reify mark retired [
+498 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-import-resolver-node\\node_modules\\safe-regex-test'
+498 silly reify ]
+499 silly reify mark retired [
+499 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-import-resolver-node\\node_modules\\set-function-length'
+499 silly reify ]
+500 silly reify mark retired [
+500 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-import\\node_modules\\available-typed-arrays'
+500 silly reify ]
+501 silly reify mark retired [
+501 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-import\\node_modules\\call-bind'
+501 silly reify ]
+502 silly reify mark retired [
+502 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-import\\node_modules\\call-bind-apply-helpers'
+502 silly reify ]
+503 silly reify mark retired [
+503 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-import\\node_modules\\dunder-proto'
+503 silly reify ]
+504 silly reify mark retired [
+504 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-import\\node_modules\\define-data-property'
+504 silly reify ]
+505 silly reify mark retired [
+505 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-import\\node_modules\\define-properties'
+505 silly reify ]
+506 silly reify mark retired [
+506 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-import\\node_modules\\es-define-property'
+506 silly reify ]
+507 silly reify mark retired [
+507 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-import\\node_modules\\es-errors'
+507 silly reify ]
+508 silly reify mark retired [
+508 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-import\\node_modules\\es-object-atoms'
+508 silly reify ]
+509 silly reify mark retired [
+509 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-import\\node_modules\\for-each'
+509 silly reify ]
+510 silly reify mark retired [
+510 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-import\\node_modules\\function-bind'
+510 silly reify ]
+511 silly reify mark retired [
+511 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-import\\node_modules\\get-proto'
+511 silly reify ]
+512 silly reify mark retired [
+512 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-import\\node_modules\\get-intrinsic'
+512 silly reify ]
+513 silly reify mark retired [
+513 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-import\\node_modules\\functions-have-names'
+513 silly reify ]
+514 silly reify mark retired [
+514 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-import\\node_modules\\gopd'
+514 silly reify ]
+515 silly reify mark retired [
+515 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-import\\node_modules\\has-property-descriptors'
+515 silly reify ]
+516 silly reify mark retired [
+516 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-import\\node_modules\\has-symbols'
+516 silly reify ]
+517 silly reify mark retired [
+517 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-import\\node_modules\\hasown'
+517 silly reify ]
+518 silly reify mark retired [
+518 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-import\\node_modules\\is-boolean-object'
+518 silly reify ]
+519 silly reify mark retired [
+519 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-import\\node_modules\\is-callable'
+519 silly reify ]
+520 silly reify mark retired [
+520 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-import\\node_modules\\is-set'
+520 silly reify ]
+521 silly reify mark retired [
+521 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-import\\node_modules\\is-string'
+521 silly reify ]
+522 silly reify mark retired [
+522 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-import\\node_modules\\is-symbol'
+522 silly reify ]
+523 silly reify mark retired [
+523 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-import\\node_modules\\math-intrinsics'
+523 silly reify ]
+524 silly reify mark retired [
+524 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-import\\node_modules\\object-keys'
+524 silly reify ]
+525 silly reify mark retired [
+525 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-import\\node_modules\\possible-typed-array-names'
+525 silly reify ]
+526 silly reify mark retired [
+526 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-import\\node_modules\\safe-regex-test'
+526 silly reify ]
+527 silly reify mark retired [
+527 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-import\\node_modules\\set-function-length'
+527 silly reify ]
+528 silly reify mark retired [
+528 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-jsx-a11y\\node_modules\\available-typed-arrays'
+528 silly reify ]
+529 silly reify mark retired [
+529 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-jsx-a11y\\node_modules\\call-bind-apply-helpers'
+529 silly reify ]
+530 silly reify mark retired [
+530 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-jsx-a11y\\node_modules\\define-data-property'
+530 silly reify ]
+531 silly reify mark retired [
+531 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-jsx-a11y\\node_modules\\dunder-proto'
+531 silly reify ]
+532 silly reify mark retired [
+532 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-jsx-a11y\\node_modules\\define-properties'
+532 silly reify ]
+533 silly reify mark retired [
+533 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-jsx-a11y\\node_modules\\call-bind'
+533 silly reify ]
+534 silly reify mark retired [
+534 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-jsx-a11y\\node_modules\\es-define-property'
+534 silly reify ]
+535 silly reify mark retired [
+535 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-jsx-a11y\\node_modules\\es-errors'
+535 silly reify ]
+536 silly reify mark retired [
+536 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-jsx-a11y\\node_modules\\es-object-atoms'
+536 silly reify ]
+537 silly reify mark retired [
+537 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-jsx-a11y\\node_modules\\for-each'
+537 silly reify ]
+538 silly reify mark retired [
+538 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-jsx-a11y\\node_modules\\function-bind'
+538 silly reify ]
+539 silly reify mark retired [
+539 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-jsx-a11y\\node_modules\\get-intrinsic'
+539 silly reify ]
+540 silly reify mark retired [
+540 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-jsx-a11y\\node_modules\\functions-have-names'
+540 silly reify ]
+541 silly reify mark retired [
+541 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-jsx-a11y\\node_modules\\get-proto'
+541 silly reify ]
+542 silly reify mark retired [
+542 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-jsx-a11y\\node_modules\\gopd'
+542 silly reify ]
+543 silly reify mark retired [
+543 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-jsx-a11y\\node_modules\\has-property-descriptors'
+543 silly reify ]
+544 silly reify mark retired [
+544 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-jsx-a11y\\node_modules\\has-symbols'
+544 silly reify ]
+545 silly reify mark retired [
+545 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-jsx-a11y\\node_modules\\hasown'
+545 silly reify ]
+546 silly reify mark retired [
+546 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-jsx-a11y\\node_modules\\is-boolean-object'
+546 silly reify ]
+547 silly reify mark retired [
+547 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-jsx-a11y\\node_modules\\is-callable'
+547 silly reify ]
+548 silly reify mark retired [
+548 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-jsx-a11y\\node_modules\\is-set'
+548 silly reify ]
+549 silly reify mark retired [
+549 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-jsx-a11y\\node_modules\\is-string'
+549 silly reify ]
+550 silly reify mark retired [
+550 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-jsx-a11y\\node_modules\\is-symbol'
+550 silly reify ]
+551 silly reify mark retired [
+551 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-jsx-a11y\\node_modules\\math-intrinsics'
+551 silly reify ]
+552 silly reify mark retired [
+552 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-jsx-a11y\\node_modules\\object-keys'
+552 silly reify ]
+553 silly reify mark retired [
+553 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-jsx-a11y\\node_modules\\possible-typed-array-names'
+553 silly reify ]
+554 silly reify mark retired [
+554 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-jsx-a11y\\node_modules\\safe-regex-test'
+554 silly reify ]
+555 silly reify mark retired [
+555 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-jsx-a11y\\node_modules\\set-function-length'
+555 silly reify ]
+556 silly reify mark retired [
+556 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-react\\node_modules\\call-bind'
+556 silly reify ]
+557 silly reify mark retired [
+557 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-react\\node_modules\\call-bind-apply-helpers'
+557 silly reify ]
+558 silly reify mark retired [
+558 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-react\\node_modules\\available-typed-arrays'
+558 silly reify ]
+559 silly reify mark retired [
+559 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-react\\node_modules\\define-properties'
+559 silly reify ]
+560 silly reify mark retired [
+560 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-react\\node_modules\\dunder-proto'
+560 silly reify ]
+561 silly reify mark retired [
+561 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-react\\node_modules\\define-data-property'
+561 silly reify ]
+562 silly reify mark retired [
+562 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-react\\node_modules\\es-define-property'
+562 silly reify ]
+563 silly reify mark retired [
+563 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-react\\node_modules\\es-errors'
+563 silly reify ]
+564 silly reify mark retired [
+564 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-react\\node_modules\\es-object-atoms'
+564 silly reify ]
+565 silly reify mark retired [
+565 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-react\\node_modules\\for-each'
+565 silly reify ]
+566 silly reify mark retired [
+566 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-react\\node_modules\\function-bind'
+566 silly reify ]
+567 silly reify mark retired [
+567 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-react\\node_modules\\get-intrinsic'
+567 silly reify ]
+568 silly reify mark retired [
+568 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-react\\node_modules\\get-proto'
+568 silly reify ]
+569 silly reify mark retired [
+569 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-react\\node_modules\\functions-have-names'
+569 silly reify ]
+570 silly reify mark retired [
+570 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-react\\node_modules\\gopd'
+570 silly reify ]
+571 silly reify mark retired [
+571 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-react\\node_modules\\has-property-descriptors'
+571 silly reify ]
+572 silly reify mark retired [
+572 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-react\\node_modules\\has-symbols'
+572 silly reify ]
+573 silly reify mark retired [
+573 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-react\\node_modules\\hasown'
+573 silly reify ]
+574 silly reify mark retired [
+574 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-react\\node_modules\\is-boolean-object'
+574 silly reify ]
+575 silly reify mark retired [
+575 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-react\\node_modules\\is-callable'
+575 silly reify ]
+576 silly reify mark retired [
+576 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-react\\node_modules\\is-string'
+576 silly reify ]
+577 silly reify mark retired [
+577 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-react\\node_modules\\is-set'
+577 silly reify ]
+578 silly reify mark retired [
+578 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-react\\node_modules\\is-symbol'
+578 silly reify ]
+579 silly reify mark retired [
+579 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-react\\node_modules\\math-intrinsics'
+579 silly reify ]
+580 silly reify mark retired [
+580 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-react\\node_modules\\object-keys'
+580 silly reify ]
+581 silly reify mark retired [
+581 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-react\\node_modules\\possible-typed-array-names'
+581 silly reify ]
+582 silly reify mark retired [
+582 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-react\\node_modules\\safe-regex-test'
+582 silly reify ]
+583 silly reify mark retired [
+583 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-react\\node_modules\\set-function-length'
+583 silly reify ]
+584 silly reify mark retired [
+584 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\next',
+584 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\.bin\\next',
+584 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\.bin\\next.cmd',
+584 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\.bin\\next.ps1'
+584 silly reify ]
+585 silly reify mark retired [
+585 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\postcss-import\\node_modules\\function-bind'
+585 silly reify ]
+586 silly reify mark retired [
+586 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\postcss-import\\node_modules\\es-errors'
+586 silly reify ]
+587 silly reify mark retired [
+587 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\postcss-import\\node_modules\\hasown'
+587 silly reify ]
+588 silly reify mark retired [
+588 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\qs\\node_modules\\call-bind-apply-helpers'
+588 silly reify ]
+589 silly reify mark retired [
+589 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\qs\\node_modules\\dunder-proto'
+589 silly reify ]
+590 silly reify mark retired [
+590 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\qs\\node_modules\\es-errors'
+590 silly reify ]
+591 silly reify mark retired [
+591 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\qs\\node_modules\\es-define-property'
+591 silly reify ]
+592 silly reify mark retired [
+592 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\qs\\node_modules\\es-object-atoms'
+592 silly reify ]
+593 silly reify mark retired [
+593 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\qs\\node_modules\\function-bind'
+593 silly reify ]
+594 silly reify mark retired [
+594 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\qs\\node_modules\\get-proto'
+594 silly reify ]
+595 silly reify mark retired [
+595 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\qs\\node_modules\\get-intrinsic'
+595 silly reify ]
+596 silly reify mark retired [
+596 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\qs\\node_modules\\gopd'
+596 silly reify ]
+597 silly reify mark retired [
+597 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\qs\\node_modules\\has-symbols'
+597 silly reify ]
+598 silly reify mark retired [
+598 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\qs\\node_modules\\math-intrinsics'
+598 silly reify ]
+599 silly reify mark retired [
+599 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\qs\\node_modules\\hasown'
+599 silly reify ]
+600 silly reify mark retired [
+600 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\tailwindcss\\node_modules\\es-errors'
+600 silly reify ]
+601 silly reify mark retired [
+601 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\tailwindcss\\node_modules\\hasown'
+601 silly reify ]
+602 silly reify mark retired [
+602 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\tailwindcss\\node_modules\\function-bind'
+602 silly reify ]
+603 silly reify mark retired [
+603 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\which-builtin-type\\node_modules\\isarray'
+603 silly reify ]
+604 silly reify mark retired [
+604 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\@next\\env'
+604 silly reify ]
+605 silly reify moves {
+605 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\braces': 'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\.braces-84gkDrXM',
+605 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\call-bound': 'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\.call-bound-1qirL2WG',
+605 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\function.prototype.name': 'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\.function.prototype.name-0m1ADxow',
+605 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\has-tostringtag': 'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\.has-tostringtag-vF7Q5OK3',
+605 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\is-async-function': 'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\.is-async-function-FqJqGZ8l',
+605 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\is-date-object': 'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\.is-date-object-xMWJuTai',
+605 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\is-generator-function': 'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\.is-generator-function-7WAkjV2f',
+605 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\is-regex': 'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\.is-regex-p328wdRr',
+605 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\is-weakref': 'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\.is-weakref-UOc3ljDt',
+605 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\picomatch': 'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\.picomatch-BVDOjsl8',
+605 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\which-boxed-primitive': 'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\.which-boxed-primitive-rhAf8QPY',
+605 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\which-collection': 'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\.which-collection-lEFQOBIC',
+605 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\which-typed-array': 'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\.which-typed-array-LGdkOyCO',
+605 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\@esbuild\\win32-x64': 'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\@esbuild\\.win32-x64-wdObnxL7',
+605 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-import-resolver-node\\node_modules\\available-typed-arrays': 'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-import-resolver-node\\node_modules\\.available-typed-arrays-I4uOwDaV',
+605 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-import-resolver-node\\node_modules\\call-bind': 'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-import-resolver-node\\node_modules\\.call-bind-PK5CleoH',
+605 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-import-resolver-node\\node_modules\\call-bind-apply-helpers': 'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-import-resolver-node\\node_modules\\.call-bind-apply-helpers-9lF4sOse',
+605 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-import-resolver-node\\node_modules\\define-data-property': 'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-import-resolver-node\\node_modules\\.define-data-property-TBhIwFMZ',
+605 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-import-resolver-node\\node_modules\\define-properties': 'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-import-resolver-node\\node_modules\\.define-properties-y4Qc5pfB',
+605 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-import-resolver-node\\node_modules\\dunder-proto': 'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-import-resolver-node\\node_modules\\.dunder-proto-8kRDYzw3',
+605 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-import-resolver-node\\node_modules\\es-define-property': 'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-import-resolver-node\\node_modules\\.es-define-property-tD5fxOeE',
+605 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-import-resolver-node\\node_modules\\es-errors': 'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-import-resolver-node\\node_modules\\.es-errors-pPRvwO9L',
+605 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-import-resolver-node\\node_modules\\es-object-atoms': 'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-import-resolver-node\\node_modules\\.es-object-atoms-T6DEx3dJ',
+605 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-import-resolver-node\\node_modules\\for-each': 'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-import-resolver-node\\node_modules\\.for-each-XXTx4hyU',
+605 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-import-resolver-node\\node_modules\\function-bind': 'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-import-resolver-node\\node_modules\\.function-bind-bnmQI1wD',
+605 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-import-resolver-node\\node_modules\\functions-have-names': 'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-import-resolver-node\\node_modules\\.functions-have-names-motBkwSv',
+605 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-import-resolver-node\\node_modules\\get-intrinsic': 'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-import-resolver-node\\node_modules\\.get-intrinsic-HXbZOs2s',
+605 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-import-resolver-node\\node_modules\\get-proto': 'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-import-resolver-node\\node_modules\\.get-proto-cpfDmCZb',
+605 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-import-resolver-node\\node_modules\\has-property-descriptors': 'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-import-resolver-node\\node_modules\\.has-property-descriptors-ZrSDfenr',
+605 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-import-resolver-node\\node_modules\\gopd': 'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-import-resolver-node\\node_modules\\.gopd-BNHKDRUx',
+605 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-import-resolver-node\\node_modules\\has-symbols': 'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-import-resolver-node\\node_modules\\.has-symbols-hJwr245k',
+605 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-import-resolver-node\\node_modules\\hasown': 'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-import-resolver-node\\node_modules\\.hasown-VEWMw1rw',
+605 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-import-resolver-node\\node_modules\\is-callable': 'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-import-resolver-node\\node_modules\\.is-callable-FNoCDqs4',
+605 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-import-resolver-node\\node_modules\\is-boolean-object': 'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-import-resolver-node\\node_modules\\.is-boolean-object-x8pa0ovc',
+605 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-import-resolver-node\\node_modules\\is-set': 'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-import-resolver-node\\node_modules\\.is-set-EyZg6Lyf',
+605 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-import-resolver-node\\node_modules\\is-symbol': 'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-import-resolver-node\\node_modules\\.is-symbol-62hvREiB',
+605 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-import-resolver-node\\node_modules\\is-string': 'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-import-resolver-node\\node_modules\\.is-string-zjyr3OTK',
+605 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-import-resolver-node\\node_modules\\math-intrinsics': 'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-import-resolver-node\\node_modules\\.math-intrinsics-fRI7yJ5e',
+605 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-import-resolver-node\\node_modules\\object-keys': 'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-import-resolver-node\\node_modules\\.object-keys-3mGBfnh9',
+605 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-import-resolver-node\\node_modules\\possible-typed-array-names': 'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-import-resolver-node\\node_modules\\.possible-typed-array-names-nVo85h2W',
+605 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-import-resolver-node\\node_modules\\safe-regex-test': 'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-import-resolver-node\\node_modules\\.safe-regex-test-ghtHAkvF',
+605 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-import-resolver-node\\node_modules\\set-function-length': 'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-import-resolver-node\\node_modules\\.set-function-length-vKN4SnBZ',
+605 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-import\\node_modules\\available-typed-arrays': 'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-import\\node_modules\\.available-typed-arrays-GYLKybft',
+605 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-import\\node_modules\\call-bind': 'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-import\\node_modules\\.call-bind-mFaf7zXd',
+605 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-import\\node_modules\\call-bind-apply-helpers': 'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-import\\node_modules\\.call-bind-apply-helpers-9jwZ9tHI',
+605 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-import\\node_modules\\dunder-proto': 'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-import\\node_modules\\.dunder-proto-QltKajqk',
+605 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-import\\node_modules\\define-data-property': 'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-import\\node_modules\\.define-data-property-70hBaS7E',
+605 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-import\\node_modules\\define-properties': 'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-import\\node_modules\\.define-properties-TjVHVFys',
+605 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-import\\node_modules\\es-define-property': 'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-import\\node_modules\\.es-define-property-tIooHnoJ',
+605 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-import\\node_modules\\es-errors': 'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-import\\node_modules\\.es-errors-Cj9aS6RX',
+605 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-import\\node_modules\\es-object-atoms': 'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-import\\node_modules\\.es-object-atoms-j5ZaDQ4k',
+605 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-import\\node_modules\\for-each': 'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-import\\node_modules\\.for-each-LWGflUQE',
+605 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-import\\node_modules\\function-bind': 'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-import\\node_modules\\.function-bind-tXxnN3W6',
+605 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-import\\node_modules\\get-proto': 'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-import\\node_modules\\.get-proto-eVdnMsP7',
+605 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-import\\node_modules\\get-intrinsic': 'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-import\\node_modules\\.get-intrinsic-qiW46j2B',
+605 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-import\\node_modules\\functions-have-names': 'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-import\\node_modules\\.functions-have-names-dz4IOgf6',
+605 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-import\\node_modules\\gopd': 'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-import\\node_modules\\.gopd-J3eIl2hR',
+605 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-import\\node_modules\\has-property-descriptors': 'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-import\\node_modules\\.has-property-descriptors-VVlQj2Jw',
+605 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-import\\node_modules\\has-symbols': 'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-import\\node_modules\\.has-symbols-LmtQ36GW',
+605 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-import\\node_modules\\hasown': 'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-import\\node_modules\\.hasown-EWleA5JD',
+605 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-import\\node_modules\\is-boolean-object': 'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-import\\node_modules\\.is-boolean-object-NZD7U2xY',
+605 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-import\\node_modules\\is-callable': 'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-import\\node_modules\\.is-callable-DN70N4Sz',
+605 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-import\\node_modules\\is-set': 'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-import\\node_modules\\.is-set-XSGrpCjt',
+605 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-import\\node_modules\\is-string': 'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-import\\node_modules\\.is-string-lN1a5KUi',
+605 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-import\\node_modules\\is-symbol': 'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-import\\node_modules\\.is-symbol-nNkMDZJh',
+605 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-import\\node_modules\\math-intrinsics': 'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-import\\node_modules\\.math-intrinsics-J00RfuzU',
+605 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-import\\node_modules\\object-keys': 'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-import\\node_modules\\.object-keys-1SHjY8xr',
+605 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-import\\node_modules\\possible-typed-array-names': 'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-import\\node_modules\\.possible-typed-array-names-D9t3yPQO',
+605 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-import\\node_modules\\safe-regex-test': 'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-import\\node_modules\\.safe-regex-test-dT94oOf6',
+605 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-import\\node_modules\\set-function-length': 'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-import\\node_modules\\.set-function-length-0cva2FIw',
+605 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-jsx-a11y\\node_modules\\available-typed-arrays': 'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-jsx-a11y\\node_modules\\.available-typed-arrays-3LOqzcct',
+605 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-jsx-a11y\\node_modules\\call-bind-apply-helpers': 'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-jsx-a11y\\node_modules\\.call-bind-apply-helpers-4ZHIVmnj',
+605 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-jsx-a11y\\node_modules\\define-data-property': 'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-jsx-a11y\\node_modules\\.define-data-property-A158j67p',
+605 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-jsx-a11y\\node_modules\\dunder-proto': 'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-jsx-a11y\\node_modules\\.dunder-proto-s3KKz67c',
+605 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-jsx-a11y\\node_modules\\define-properties': 'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-jsx-a11y\\node_modules\\.define-properties-eWHt3asy',
+605 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-jsx-a11y\\node_modules\\call-bind': 'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-jsx-a11y\\node_modules\\.call-bind-iK5NBg5M',
+605 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-jsx-a11y\\node_modules\\es-define-property': 'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-jsx-a11y\\node_modules\\.es-define-property-bSKKSy00',
+605 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-jsx-a11y\\node_modules\\es-errors': 'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-jsx-a11y\\node_modules\\.es-errors-kdrCTuZb',
+605 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-jsx-a11y\\node_modules\\es-object-atoms': 'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-jsx-a11y\\node_modules\\.es-object-atoms-JO1zc6mh',
+605 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-jsx-a11y\\node_modules\\for-each': 'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-jsx-a11y\\node_modules\\.for-each-V9ozqekg',
+605 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-jsx-a11y\\node_modules\\function-bind': 'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-jsx-a11y\\node_modules\\.function-bind-A7SCfyPg',
+605 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-jsx-a11y\\node_modules\\get-intrinsic': 'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-jsx-a11y\\node_modules\\.get-intrinsic-MIO0FcYB',
+605 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-jsx-a11y\\node_modules\\functions-have-names': 'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-jsx-a11y\\node_modules\\.functions-have-names-fe2ImEQG',
+605 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-jsx-a11y\\node_modules\\get-proto': 'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-jsx-a11y\\node_modules\\.get-proto-2tbdTbj5',
+605 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-jsx-a11y\\node_modules\\gopd': 'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-jsx-a11y\\node_modules\\.gopd-99LMfrRK',
+605 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-jsx-a11y\\node_modules\\has-property-descriptors': 'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-jsx-a11y\\node_modules\\.has-property-descriptors-8rBcjOWv',
+605 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-jsx-a11y\\node_modules\\has-symbols': 'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-jsx-a11y\\node_modules\\.has-symbols-ZshFcI14',
+605 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-jsx-a11y\\node_modules\\hasown': 'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-jsx-a11y\\node_modules\\.hasown-C9iG8H09',
+605 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-jsx-a11y\\node_modules\\is-boolean-object': 'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-jsx-a11y\\node_modules\\.is-boolean-object-Zfsd8ada',
+605 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-jsx-a11y\\node_modules\\is-callable': 'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-jsx-a11y\\node_modules\\.is-callable-ee4l6Q9s',
+605 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-jsx-a11y\\node_modules\\is-set': 'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-jsx-a11y\\node_modules\\.is-set-kbqinM3Z',
+605 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-jsx-a11y\\node_modules\\is-string': 'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-jsx-a11y\\node_modules\\.is-string-JlugTltw',
+605 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-jsx-a11y\\node_modules\\is-symbol': 'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-jsx-a11y\\node_modules\\.is-symbol-cX404UcI',
+605 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-jsx-a11y\\node_modules\\math-intrinsics': 'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-jsx-a11y\\node_modules\\.math-intrinsics-dTS35pFs',
+605 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-jsx-a11y\\node_modules\\object-keys': 'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-jsx-a11y\\node_modules\\.object-keys-2nrJvfYs',
+605 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-jsx-a11y\\node_modules\\possible-typed-array-names': 'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-jsx-a11y\\node_modules\\.possible-typed-array-names-pivIUaGV',
+605 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-jsx-a11y\\node_modules\\safe-regex-test': 'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-jsx-a11y\\node_modules\\.safe-regex-test-fTcsZYxG',
+605 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-jsx-a11y\\node_modules\\set-function-length': 'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-jsx-a11y\\node_modules\\.set-function-length-xmfYm3Ku',
+605 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-react\\node_modules\\call-bind': 'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-react\\node_modules\\.call-bind-Db8iaPMB',
+605 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-react\\node_modules\\call-bind-apply-helpers': 'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-react\\node_modules\\.call-bind-apply-helpers-SrgVEf8R',
+605 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-react\\node_modules\\available-typed-arrays': 'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-react\\node_modules\\.available-typed-arrays-R04xtRW9',
+605 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-react\\node_modules\\define-properties': 'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-react\\node_modules\\.define-properties-3Rrr69Cz',
+605 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-react\\node_modules\\dunder-proto': 'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-react\\node_modules\\.dunder-proto-5u9hzWRe',
+605 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-react\\node_modules\\define-data-property': 'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-react\\node_modules\\.define-data-property-6BYm1OhW',
+605 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-react\\node_modules\\es-define-property': 'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-react\\node_modules\\.es-define-property-9EVwwaFi',
+605 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-react\\node_modules\\es-errors': 'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-react\\node_modules\\.es-errors-joYLFmjK',
+605 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-react\\node_modules\\es-object-atoms': 'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-react\\node_modules\\.es-object-atoms-SuOmCER0',
+605 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-react\\node_modules\\for-each': 'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-react\\node_modules\\.for-each-Ct2Ybl93',
+605 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-react\\node_modules\\function-bind': 'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-react\\node_modules\\.function-bind-wYncztKF',
+605 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-react\\node_modules\\get-intrinsic': 'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-react\\node_modules\\.get-intrinsic-yTGrSsbd',
+605 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-react\\node_modules\\get-proto': 'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-react\\node_modules\\.get-proto-GZu7sxMd',
+605 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-react\\node_modules\\functions-have-names': 'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-react\\node_modules\\.functions-have-names-OUYDelrS',
+605 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-react\\node_modules\\gopd': 'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-react\\node_modules\\.gopd-ddXYryx0',
+605 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-react\\node_modules\\has-property-descriptors': 'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-react\\node_modules\\.has-property-descriptors-JjmcOiYM',
+605 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-react\\node_modules\\has-symbols': 'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-react\\node_modules\\.has-symbols-bBQENDFB',
+605 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-react\\node_modules\\hasown': 'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-react\\node_modules\\.hasown-n4P7jnxj',
+605 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-react\\node_modules\\is-boolean-object': 'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-react\\node_modules\\.is-boolean-object-AcMzkKVJ',
+605 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-react\\node_modules\\is-callable': 'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-react\\node_modules\\.is-callable-hSwzLcn0',
+605 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-react\\node_modules\\is-string': 'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-react\\node_modules\\.is-string-xZKQav7g',
+605 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-react\\node_modules\\is-set': 'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-react\\node_modules\\.is-set-9Onz7tAL',
+605 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-react\\node_modules\\is-symbol': 'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-react\\node_modules\\.is-symbol-tb6lDnYz',
+605 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-react\\node_modules\\math-intrinsics': 'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-react\\node_modules\\.math-intrinsics-hiuIBJNT',
+605 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-react\\node_modules\\object-keys': 'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-react\\node_modules\\.object-keys-cqLW6nlf',
+605 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-react\\node_modules\\possible-typed-array-names': 'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-react\\node_modules\\.possible-typed-array-names-ptTswmXD',
+605 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-react\\node_modules\\safe-regex-test': 'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-react\\node_modules\\.safe-regex-test-w65LdAV2',
+605 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-react\\node_modules\\set-function-length': 'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\eslint-plugin-react\\node_modules\\.set-function-length-PtKXUrR4',
+605 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\next': 'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\.next-049LjBAC',
+605 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\.bin\\next': 'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\.bin\\.next-bWsuQlB3',
+605 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\.bin\\next.cmd': 'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\.bin\\.next.cmd-md1n135r',
+605 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\.bin\\next.ps1': 'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\.bin\\.next.ps1-LO4HhyXZ',
+605 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\postcss-import\\node_modules\\function-bind': 'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\postcss-import\\node_modules\\.function-bind-Ii5Ll4nf',
+605 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\postcss-import\\node_modules\\es-errors': 'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\postcss-import\\node_modules\\.es-errors-h8985ABq',
+605 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\postcss-import\\node_modules\\hasown': 'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\postcss-import\\node_modules\\.hasown-Xwf5mXqN',
+605 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\qs\\node_modules\\call-bind-apply-helpers': 'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\qs\\node_modules\\.call-bind-apply-helpers-dJ9dPZWp',
+605 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\qs\\node_modules\\dunder-proto': 'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\qs\\node_modules\\.dunder-proto-HQD47c8V',
+605 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\qs\\node_modules\\es-errors': 'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\qs\\node_modules\\.es-errors-eVtqxdFe',
+605 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\qs\\node_modules\\es-define-property': 'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\qs\\node_modules\\.es-define-property-GvGmfjfG',
+605 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\qs\\node_modules\\es-object-atoms': 'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\qs\\node_modules\\.es-object-atoms-Hnh2iSMX',
+605 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\qs\\node_modules\\function-bind': 'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\qs\\node_modules\\.function-bind-LeMaAkmF',
+605 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\qs\\node_modules\\get-proto': 'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\qs\\node_modules\\.get-proto-TZFdEtoH',
+605 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\qs\\node_modules\\get-intrinsic': 'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\qs\\node_modules\\.get-intrinsic-YAH1flIw',
+605 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\qs\\node_modules\\gopd': 'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\qs\\node_modules\\.gopd-dDzRxsMi',
+605 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\qs\\node_modules\\has-symbols': 'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\qs\\node_modules\\.has-symbols-xacvEzSO',
+605 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\qs\\node_modules\\math-intrinsics': 'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\qs\\node_modules\\.math-intrinsics-4spAj3uk',
+605 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\qs\\node_modules\\hasown': 'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\qs\\node_modules\\.hasown-6ZHKiETJ',
+605 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\tailwindcss\\node_modules\\es-errors': 'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\tailwindcss\\node_modules\\.es-errors-qQ96SsPs',
+605 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\tailwindcss\\node_modules\\hasown': 'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\tailwindcss\\node_modules\\.hasown-2WDBB1tN',
+605 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\tailwindcss\\node_modules\\function-bind': 'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\tailwindcss\\node_modules\\.function-bind-SHhqePji',
+605 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\which-builtin-type\\node_modules\\isarray': 'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\which-builtin-type\\node_modules\\.isarray-P7Wqi2cy',
+605 silly reify   'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\@next\\env': 'C:\\Users\\lenovo\\Documents\\Codex\\2026-06-09\\build-a-complete-saas-application-called\\node_modules\\@next\\.env-ik0DvRWH'
+605 silly reify }
+606 silly audit bulk request {
+606 silly audit   '@alloc/quick-lru': [ '5.2.0' ],
+606 silly audit   '@babel/runtime': [ '7.29.7' ],
+606 silly audit   '@emnapi/core': [ '1.10.0' ],
+606 silly audit   tslib: [ '2.8.1' ],
+606 silly audit   '@emnapi/runtime': [ '1.10.0' ],
+606 silly audit   '@emnapi/wasi-threads': [ '1.2.1' ],
+606 silly audit   '@esbuild/win32-x64': [ '0.28.0' ],
+606 silly audit   '@eslint-community/eslint-utils': [ '4.9.1' ],
+606 silly audit   '@eslint-community/regexpp': [ '4.12.2' ],
+606 silly audit   '@eslint/eslintrc': [ '2.1.4' ],
+606 silly audit   'import-fresh': [ '3.3.1' ],
+606 silly audit   'strip-json-comments': [ '3.1.1' ],
+606 silly audit   '@eslint/js': [ '8.57.1' ],
+606 silly audit   '@humanwhocodes/config-array': [ '0.13.0' ],
+606 silly audit   '@humanwhocodes/object-schema': [ '2.0.3' ],
+606 silly audit   '@humanwhocodes/module-importer': [ '1.0.1' ],
+606 silly audit   '@jridgewell/resolve-uri': [ '3.1.2' ],
+606 silly audit   '@napi-rs/wasm-runtime': [ '1.1.4' ],
+606 silly audit   '@next-auth/prisma-adapter': [ '1.0.7' ],
+606 silly audit   '@next/eslint-plugin-next': [ '14.2.35' ],
+606 silly audit   '@isaacs/cliui': [ '8.0.2' ],
+606 silly audit   'ansi-regex': [ '6.2.2', '5.0.1' ],
+606 silly audit   'strip-ansi': [ '7.2.0', '6.0.1' ],
+606 silly audit   '@pkgjs/parseargs': [ '0.11.0' ],
+606 silly audit   'ansi-styles': [ '6.2.3', '4.3.0' ],
+606 silly audit   'brace-expansion': [ '2.1.1', '5.0.6', '1.1.15' ],
+606 silly audit   'color-convert': [ '2.0.1' ],
+606 silly audit   'color-name': [ '1.1.4', '2.1.0' ],
+606 silly audit   'emoji-regex': [ '9.2.2', '8.0.0' ],
+606 silly audit   'foreground-child': [ '3.3.1' ],
+606 silly audit   glob: [ '10.3.10', '7.2.3' ],
+606 silly audit   jackspeak: [ '2.3.6' ],
+606 silly audit   'lru-cache': [ '10.4.3', '6.0.0' ],
+606 silly audit   minimatch: [ '9.0.9', '10.2.5', '3.1.5' ],
+606 silly audit   minipass: [ '7.1.3' ],
+606 silly audit   'path-scurry': [ '1.11.1' ],
+606 silly audit   'signal-exit': [ '4.1.0' ],
+606 silly audit   'string-width': [ '5.1.2', '4.2.3' ],
+606 silly audit   'wrap-ansi': [ '8.1.0', '7.0.0' ],
+606 silly audit   '@next/swc-darwin-arm64': [ '14.2.33' ],
+606 silly audit   '@next/swc-darwin-x64': [ '14.2.33' ],
+606 silly audit   '@next/swc-linux-arm64-gnu': [ '14.2.33' ],
+606 silly audit   '@next/swc-linux-arm64-musl': [ '14.2.33' ],
+606 silly audit   '@next/swc-linux-x64-gnu': [ '14.2.33' ],
+606 silly audit   '@next/swc-linux-x64-musl': [ '14.2.33' ],
+606 silly audit   '@next/swc-win32-arm64-msvc': [ '14.2.33' ],
+606 silly audit   '@next/swc-win32-ia32-msvc': [ '14.2.33' ],
+606 silly audit   '@next/swc-win32-x64-msvc': [ '14.2.33' ],
+606 silly audit   '@nodelib/fs.walk': [ '1.2.8' ],
+606 silly audit   '@nodelib/fs.scandir': [ '2.1.5' ],
+606 silly audit   '@nodelib/fs.stat': [ '2.0.5' ],
+606 silly audit   fastq: [ '1.20.1' ],
+606 silly audit   reusify: [ '1.1.0' ],
+606 silly audit   'run-parallel': [ '1.2.0' ],
+606 silly audit   '@prisma/client': [ '5.22.0' ],
+606 silly audit   '@prisma/engines': [ '5.22.0' ],
+606 silly audit   '@prisma/engines-version': [ '5.22.0-44.605197351a3c8bdd595af2d2a9bc3025bca48ea2' ],
+606 silly audit   '@prisma/debug': [ '5.22.0' ],
+606 silly audit   '@prisma/fetch-engine': [ '5.22.0' ],
+606 silly audit   '@prisma/get-platform': [ '5.22.0' ],
+606 silly audit   '@react-pdf/fns': [ '3.1.3' ],
+606 silly audit   '@react-pdf/font': [ '4.0.8' ],
+606 silly audit   '@swc/helpers': [ '0.5.23', '0.5.5' ],
+606 silly audit   'base64-js': [ '1.5.1', '0.0.8' ],
+606 silly audit   brotli: [ '1.3.3' ],
+606 silly audit   fontkit: [ '2.0.4' ],
+606 silly audit   'is-url': [ '1.2.4' ],
+606 silly audit   pako: [ '0.2.9', '1.0.11' ],
+606 silly audit   restructure: [ '3.0.2' ],
+606 silly audit   'tiny-inflate': [ '1.0.3' ],
+606 silly audit   'unicode-properties': [ '1.4.1' ],
+606 silly audit   'unicode-trie': [ '2.0.0' ],
+606 silly audit   '@react-pdf/layout': [ '4.6.1' ],
+606 silly audit   '@react-pdf/image': [ '3.1.0' ],
+606 silly audit   '@react-pdf/stylesheet': [ '6.2.1' ],
+606 silly audit   '@react-pdf/svg': [ '1.1.0' ],
+606 silly audit   '@react-pdf/textkit': [ '6.3.0' ],
+606 silly audit   'bidi-js': [ '1.0.3' ],
+606 silly audit   'color-string': [ '2.1.4' ],
+606 silly audit   'emoji-regex-xs': [ '1.0.0' ],
+606 silly audit   fflate: [ '0.8.3' ],
+606 silly audit   'hsl-to-hex': [ '1.0.0' ],
+606 silly audit   hyphen: [ '1.14.1' ],
+606 silly audit   'jay-peg': [ '1.1.1' ],
+606 silly audit   'media-engine': [ '1.0.3' ],
+606 silly audit   'png-js': [ '2.0.0' ],
+606 silly audit   'require-from-string': [ '2.0.2' ],
+606 silly audit   'yoga-layout': [ '3.2.1' ],
+606 silly audit   '@react-pdf/pdfkit': [ '5.1.1' ],
+606 silly audit   '@noble/ciphers': [ '1.3.0' ],
+606 silly audit   '@noble/hashes': [ '1.8.0' ],
+606 silly audit   'browserify-zlib': [ '0.2.0' ],
+606 silly audit   'js-md5': [ '0.8.3' ],
+606 silly audit   linebreak: [ '1.1.0' ],
+606 silly audit   'vite-compatible-readable-stream': [ '3.6.1' ],
+606 silly audit   '@react-pdf/primitives': [ '4.3.0' ],
+606 silly audit   '@react-pdf/reconciler': [ '2.0.0' ],
+606 silly audit   scheduler: [ '0.25.0-rc-603e6108-20241029', '0.23.2' ],
+606 silly audit   '@react-pdf/render': [ '4.5.1' ],
+606 silly audit   'abs-svg-path': [ '0.1.1' ],
+606 silly audit   'normalize-svg-path': [ '1.1.0' ],
+606 silly audit   'parse-svg-path': [ '0.1.2' ],
+606 silly audit   'svg-arc-to-cubic-bezier': [ '3.2.0' ],
+606 silly audit   '@react-pdf/renderer': [ '4.5.1' ],
+606 silly audit   '@react-pdf/types': [ '2.11.1' ],
+606 silly audit   '@rushstack/eslint-patch': [ '1.16.1' ],
+606 silly audit   '@stripe/stripe-js': [ '4.10.0' ],
+606 silly audit   '@swc/counter': [ '0.1.3' ],
+606 silly audit   '@tybys/wasm-util': [ '0.10.2' ],
+606 silly audit   '@types/bcryptjs': [ '2.4.6' ],
+606 silly audit   '@types/json5': [ '0.0.29' ],
+606 silly audit   '@types/node': [ '20.19.42', '25.9.2' ],
+606 silly audit   '@types/react': [ '18.3.31' ],
+606 silly audit   '@types/react-dom': [ '18.3.7' ],
+606 silly audit   '@typescript-eslint/eslint-plugin': [ '8.61.0' ],
+606 silly audit   '@typescript-eslint/project-service': [ '8.61.0' ],
+606 silly audit   '@typescript-eslint/scope-manager': [ '8.61.0' ],
+606 silly audit   '@typescript-eslint/tsconfig-utils': [ '8.61.0' ],
+606 silly audit   '@typescript-eslint/type-utils': [ '8.61.0' ],
+606 silly audit   '@typescript-eslint/types': [ '8.61.0' ],
+606 silly audit   '@typescript-eslint/typescript-estree': [ '8.61.0' ],
+606 silly audit   '@typescript-eslint/utils': [ '8.61.0' ],
+606 silly audit   '@typescript-eslint/visitor-keys': [ '8.61.0' ],
+606 silly audit   'balanced-match': [ '4.0.4', '1.0.2' ],
+606 silly audit   'eslint-visitor-keys': [ '5.0.1', '3.4.3' ],
+606 silly audit   fdir: [ '6.5.0' ],
+606 silly audit   ignore: [ '7.0.5', '5.3.2' ],
+606 silly audit   picomatch: [ '4.0.4', '2.3.2' ],
+606 silly audit   semver: [ '7.8.3', '6.3.1' ],
+606 silly audit   tinyglobby: [ '0.2.17' ],
+606 silly audit   'ts-api-utils': [ '2.5.0' ],
+606 silly audit   '@typescript-eslint/parser': [ '8.61.0' ],
+606 silly audit   '@ungap/structured-clone': [ '1.3.1' ],
+606 silly audit   '@unrs/resolver-binding-android-arm-eabi': [ '1.12.2' ],
+606 silly audit   '@unrs/resolver-binding-android-arm64': [ '1.12.2' ],
+606 silly audit   '@unrs/resolver-binding-darwin-arm64': [ '1.12.2' ],
+606 silly audit   '@unrs/resolver-binding-darwin-x64': [ '1.12.2' ],
+606 silly audit   '@unrs/resolver-binding-freebsd-x64': [ '1.12.2' ],
+606 silly audit   '@unrs/resolver-binding-linux-arm-gnueabihf': [ '1.12.2' ],
+606 silly audit   '@unrs/resolver-binding-linux-arm-musleabihf': [ '1.12.2' ],
+606 silly audit   '@unrs/resolver-binding-linux-arm64-gnu': [ '1.12.2' ],
+606 silly audit   '@unrs/resolver-binding-linux-arm64-musl': [ '1.12.2' ],
+606 silly audit   '@unrs/resolver-binding-linux-loong64-gnu': [ '1.12.2' ],
+606 silly audit   '@unrs/resolver-binding-linux-loong64-musl': [ '1.12.2' ],
+606 silly audit   '@unrs/resolver-binding-linux-ppc64-gnu': [ '1.12.2' ],
+606 silly audit   '@unrs/resolver-binding-linux-riscv64-gnu': [ '1.12.2' ],
+606 silly audit   '@unrs/resolver-binding-linux-riscv64-musl': [ '1.12.2' ],
+606 silly audit   '@unrs/resolver-binding-linux-s390x-gnu': [ '1.12.2' ],
+606 silly audit   '@unrs/resolver-binding-linux-x64-gnu': [ '1.12.2' ],
+606 silly audit   '@unrs/resolver-binding-linux-x64-musl': [ '1.12.2' ],
+606 silly audit   '@unrs/resolver-binding-openharmony-arm64': [ '1.12.2' ],
+606 silly audit   '@unrs/resolver-binding-wasm32-wasi': [ '1.12.2' ],
+606 silly audit   '@unrs/resolver-binding-win32-arm64-msvc': [ '1.12.2' ],
+606 silly audit   '@unrs/resolver-binding-win32-ia32-msvc': [ '1.12.2' ],
+606 silly audit   '@unrs/resolver-binding-win32-x64-msvc': [ '1.12.2' ],
+606 silly audit   ajv: [ '6.15.0' ],
+606 silly audit   'fast-json-stable-stringify': [ '2.1.0' ],
+606 silly audit   'json-schema-traverse': [ '0.4.1' ],
+606 silly audit   'uri-js': [ '4.4.1' ],
+606 silly audit   'any-promise': [ '1.3.0' ],
+606 silly audit   anymatch: [ '3.1.3' ],
+606 silly audit   arg: [ '5.0.2' ],
+606 silly audit   autoprefixer: [ '10.5.0' ],
+606 silly audit   bcryptjs: [ '2.4.3' ],
+606 silly audit   'binary-extensions': [ '2.3.0' ],
+606 silly audit   braces: [ '3.0.3' ],
+606 silly audit   browserslist: [ '4.28.2' ],
+606 silly audit   'baseline-browser-mapping': [ '2.10.34' ],
+606 silly audit   'electron-to-chromium': [ '1.5.369' ],
+606 silly audit   'node-releases': [ '2.0.47' ],
+606 silly audit   'update-browserslist-db': [ '1.2.3' ],
+606 silly audit   busboy: [ '1.6.0' ],
+606 silly audit   streamsearch: [ '1.1.0' ],
+606 silly audit   'call-bound': [ '1.0.4' ],
+606 silly audit   callsites: [ '3.1.0' ],
+606 silly audit   'camelcase-css': [ '2.0.1' ],
+606 silly audit   'caniuse-lite': [ '1.0.30001797' ],
+606 silly audit   chalk: [ '4.1.2' ],
+606 silly audit   'supports-color': [ '7.2.0' ],
+606 silly audit   chokidar: [ '3.6.0' ],
+606 silly audit   'glob-parent': [ '5.1.2', '6.0.2' ],
+606 silly audit   'client-only': [ '0.0.1' ],
+606 silly audit   clone: [ '2.1.2' ],
+606 silly audit   clsx: [ '2.1.1' ],
+606 silly audit   commander: [ '4.1.1' ],
+606 silly audit   'concat-map': [ '0.0.1' ],
+606 silly audit   'core-util-is': [ '1.0.3' ],
+606 silly audit   'cross-spawn': [ '7.0.6' ],
+606 silly audit   'path-key': [ '3.1.1' ],
+606 silly audit   'shebang-command': [ '2.0.0' ],
+606 silly audit   which: [ '2.0.2' ],
+606 silly audit   cssesc: [ '3.0.0' ],
+606 silly audit   csstype: [ '3.2.3' ],
+606 silly audit   debug: [ '4.4.3', '3.2.7' ],
+606 silly audit   ms: [ '2.1.3' ],
+606 silly audit   dfa: [ '1.2.0' ],
+606 silly audit   didyoumean: [ '1.2.2' ],
+606 silly audit   dlv: [ '1.1.3' ],
+606 silly audit   doctrine: [ '3.0.0', '2.1.0' ],
+606 silly audit   docx: [ '9.7.1' ],
+606 silly audit   'undici-types': [ '7.24.6', '6.21.0' ],
+606 silly audit   eastasianwidth: [ '0.2.0' ],
+606 silly audit   esbuild: [ '0.28.0' ],
+606 silly audit   escalade: [ '3.2.0' ],
+606 silly audit   'escape-string-regexp': [ '4.0.0' ],
+606 silly audit   eslint: [ '8.57.1' ],
+606 silly audit   'eslint-config-next': [ '14.2.35' ],
+606 silly audit   '@nolyfill/is-core-module': [ '1.0.39' ],
+606 silly audit   'eslint-import-resolver-typescript': [ '3.10.1' ],
+606 silly audit   'get-tsconfig': [ '4.14.0' ],
+606 silly audit   'is-bun-module': [ '2.0.0' ],
+606 silly audit   'napi-postinstall': [ '0.3.4' ],
+606 silly audit   'resolve-pkg-maps': [ '1.0.0' ],
+606 silly audit   'stable-hash': [ '0.0.5' ],
+606 silly audit   'unrs-resolver': [ '1.12.2' ],
+606 silly audit   'eslint-import-resolver-node': [ '0.3.10' ],
+606 silly audit   'array-buffer-byte-length': [ '1.0.2' ],
+606 silly audit   'array.prototype.flatmap': [ '1.3.3' ],
+606 silly audit   'arraybuffer.prototype.slice': [ '1.0.4' ],
+606 silly audit   'available-typed-arrays': [ '1.0.7' ],
+606 silly audit   'call-bind': [ '1.0.9' ],
+606 silly audit   'call-bind-apply-helpers': [ '1.0.2' ],
+606 silly audit   'data-view-buffer': [ '1.0.2' ],
+606 silly audit   'data-view-byte-length': [ '1.0.2' ],
+606 silly audit   'data-view-byte-offset': [ '1.0.1' ],
+606 silly audit   'define-data-property': [ '1.1.4' ],
+606 silly audit   'define-properties': [ '1.2.1' ],
+606 silly audit   'dunder-proto': [ '1.0.1' ],
+606 silly audit   'es-abstract': [ '1.24.2' ],
+606 silly audit   'es-define-property': [ '1.0.1' ],
+606 silly audit   'es-errors': [ '1.3.0' ],
+606 silly audit   'es-object-atoms': [ '1.1.2' ],
+606 silly audit   'es-set-tostringtag': [ '2.1.0' ],
+606 silly audit   'es-shim-unscopables': [ '1.1.0' ],
+606 silly audit   'es-to-primitive': [ '1.3.0' ],
+606 silly audit   'for-each': [ '0.3.5' ],
+606 silly audit   'function-bind': [ '1.1.2' ],
+606 silly audit   'function.prototype.name': [ '1.1.8' ],
+606 silly audit   'functions-have-names': [ '1.2.3' ],
+606 silly audit   'get-intrinsic': [ '1.3.0' ],
+606 silly audit   'get-proto': [ '1.0.1' ],
+606 silly audit   'get-symbol-description': [ '1.1.0' ],
+606 silly audit   globalthis: [ '1.0.4' ],
+606 silly audit   gopd: [ '1.2.0' ],
+606 silly audit   'has-property-descriptors': [ '1.0.2' ],
+606 silly audit   'has-proto': [ '1.2.0' ],
+606 silly audit   'has-symbols': [ '1.1.0' ],
+606 silly audit   'has-tostringtag': [ '1.0.2' ],
+606 silly audit   hasown: [ '2.0.4' ],
+606 silly audit   'internal-slot': [ '1.1.0' ],
+606 silly audit   'is-array-buffer': [ '3.0.5' ],
+606 silly audit   'is-boolean-object': [ '1.2.2' ],
+606 silly audit   'is-callable': [ '1.2.7' ],
+606 silly audit   'is-core-module': [ '2.16.2' ],
+606 silly audit   'is-data-view': [ '1.0.2' ],
+606 silly audit   'is-date-object': [ '1.1.0' ],
+606 silly audit   'is-negative-zero': [ '2.0.3' ],
+606 silly audit   'is-regex': [ '1.2.1' ],
+606 silly audit   'is-set': [ '2.0.3' ],
+606 silly audit   'is-shared-array-buffer': [ '1.0.4' ],
+606 silly audit   'is-string': [ '1.1.1' ],
+606 silly audit   'is-symbol': [ '1.1.1' ],
+606 silly audit   'is-typed-array': [ '1.1.15' ],
+606 silly audit   'is-weakref': [ '1.1.1' ],
+606 silly audit   isarray: [ '2.0.5', '1.0.0' ],
+606 silly audit   'math-intrinsics': [ '1.1.0' ],
+606 silly audit   'node-exports-info': [ '1.6.0' ],
+606 silly audit   'object-inspect': [ '1.13.4' ],
+606 silly audit   'object-keys': [ '1.1.1' ],
+606 silly audit   'object.assign': [ '4.1.7' ],
+606 silly audit   'object.entries': [ '1.1.9' ],
+606 silly audit   'own-keys': [ '1.0.1' ],
+606 silly audit   'possible-typed-array-names': [ '1.1.0' ],
+606 silly audit   'reflect.getprototypeof': [ '1.0.10' ],
+606 silly audit   'regexp.prototype.flags': [ '1.5.4' ],
+606 silly audit   resolve: [ '2.0.0-next.7', '1.22.12' ],
+606 silly audit   'safe-array-concat': [ '1.1.4' ],
+606 silly audit   'safe-push-apply': [ '1.0.0' ],
+606 silly audit   'safe-regex-test': [ '1.1.0' ],
+606 silly audit   'set-function-name': [ '2.0.2' ],
+606 silly audit   'set-proto': [ '1.0.0' ],
+606 silly audit   'side-channel': [ '1.1.1' ],
+606 silly audit   'side-channel-list': [ '1.0.1' ],
+606 silly audit   'side-channel-map': [ '1.0.1' ],
+606 silly audit   'side-channel-weakmap': [ '1.0.2' ],
+606 silly audit   'stop-iteration-iterator': [ '1.1.0' ],
+606 silly audit   'string.prototype.trim': [ '1.2.11' ],
+606 silly audit   'string.prototype.trimend': [ '1.0.10' ],
+606 silly audit   'string.prototype.trimstart': [ '1.0.8' ],
+606 silly audit   'supports-preserve-symlinks-flag': [ '1.0.0' ],
+606 silly audit   'typed-array-buffer': [ '1.0.3' ],
+606 silly audit   'typed-array-byte-length': [ '1.0.3' ],
+606 silly audit   'typed-array-byte-offset': [ '1.0.4' ],
+606 silly audit   'typed-array-length': [ '1.0.8' ],
+606 silly audit   'unbox-primitive': [ '1.1.0' ],
+606 silly audit   'which-boxed-primitive': [ '1.1.1' ],
+606 silly audit   'which-typed-array': [ '1.1.22' ],
+606 silly audit   'eslint-plugin-import': [ '2.32.0' ],
+606 silly audit   '@rtsao/scc': [ '1.1.0' ],
+606 silly audit   'array-includes': [ '3.1.9' ],
+606 silly audit   'array.prototype.findlastindex': [ '1.2.6' ],
+606 silly audit   'array.prototype.flat': [ '1.3.3' ],
+606 silly audit   'eslint-module-utils': [ '2.13.0' ],
+606 silly audit   json5: [ '1.0.2' ],
+606 silly audit   minimist: [ '1.2.8' ],
+606 silly audit   'object.fromentries': [ '2.0.8' ],
+606 silly audit   'object.groupby': [ '1.0.3' ],
+606 silly audit   'object.values': [ '1.2.1' ],
+606 silly audit   'tsconfig-paths': [ '3.15.0' ],
+606 silly audit   'eslint-plugin-jsx-a11y': [ '6.10.2' ],
+606 silly audit   'aria-query': [ '5.3.2' ],
+606 silly audit   'ast-types-flow': [ '0.0.8' ],
+606 silly audit   'axe-core': [ '4.12.0' ],
+606 silly audit   'axobject-query': [ '4.1.0' ],
+606 silly audit   'damerau-levenshtein': [ '1.0.8' ],
+606 silly audit   'jsx-ast-utils': [ '3.3.5' ],
+606 silly audit   'language-subtag-registry': [ '0.3.23' ],
+606 silly audit   'language-tags': [ '1.0.9' ],
+606 silly audit   'string.prototype.includes': [ '2.0.1' ],
+606 silly audit   'eslint-plugin-react': [ '7.37.5' ],
+606 silly audit   'eslint-plugin-react-hooks': [ '5.0.0-canary-7118f5dd7-20230705' ],
+606 silly audit   'array.prototype.findlast': [ '1.2.5' ],
+606 silly audit   'array.prototype.tosorted': [ '1.1.4' ],
+606 silly audit   'es-iterator-helpers': [ '1.3.2' ],
+606 silly audit   estraverse: [ '5.3.0' ],
+606 silly audit   'iterator.prototype': [ '1.1.5' ],
+606 silly audit   'string.prototype.matchall': [ '4.0.12' ],
+606 silly audit   'string.prototype.repeat': [ '1.0.0' ],
+606 silly audit   'eslint-scope': [ '7.2.2' ],
+606 silly audit   esrecurse: [ '4.3.0' ],
+606 silly audit   espree: [ '9.6.1' ],
+606 silly audit   acorn: [ '8.16.0' ],
+606 silly audit   'acorn-jsx': [ '5.3.2' ],
+606 silly audit   esquery: [ '1.7.0' ],
+606 silly audit   esutils: [ '2.0.3' ],
+606 silly audit   events: [ '3.3.0' ],
+606 silly audit   'fast-deep-equal': [ '3.1.3' ],
+606 silly audit   'fast-glob': [ '3.3.3' ],
+606 silly audit   'fast-levenshtein': [ '2.0.6' ],
+606 silly audit   'file-entry-cache': [ '6.0.1' ],
+606 silly audit   'flat-cache': [ '3.2.0' ],
+606 silly audit   flatted: [ '3.4.2' ],
+606 silly audit   keyv: [ '4.5.4' ],
+606 silly audit   rimraf: [ '3.0.2' ],
+606 silly audit   'fill-range': [ '7.1.1' ],
+606 silly audit   'find-up': [ '5.0.0' ],
+606 silly audit   'locate-path': [ '6.0.0' ],
+606 silly audit   'p-locate': [ '5.0.0' ],
+606 silly audit   'path-exists': [ '4.0.0' ],
+606 silly audit   'fraction.js': [ '5.3.4' ],
+606 silly audit   'fs.realpath': [ '1.0.0' ],
+606 silly audit   fsevents: [ '2.3.3' ],
+606 silly audit   globals: [ '13.24.0' ],
+606 silly audit   'type-fest': [ '0.20.2' ],
+606 silly audit   'graceful-fs': [ '4.2.11' ],
+606 silly audit   graphemer: [ '1.4.0' ],
+606 silly audit   'has-bigints': [ '1.1.0' ],
+606 silly audit   'has-flag': [ '4.0.0' ],
+606 silly audit   'hash.js': [ '1.1.7' ],
+606 silly audit   'hsl-to-rgb-for-reals': [ '1.1.1' ],
+606 silly audit   immediate: [ '3.0.6' ],
+606 silly audit   imurmurhash: [ '0.1.4' ],
+606 silly audit   inflight: [ '1.0.6' ],
+606 silly audit   inherits: [ '2.0.4' ],
+606 silly audit   'is-async-function': [ '2.1.1' ],
+606 silly audit   'is-bigint': [ '1.1.0' ],
+606 silly audit   'is-binary-path': [ '2.1.0' ],
+606 silly audit   'is-extglob': [ '2.1.1' ],
+606 silly audit   'is-finalizationregistry': [ '1.1.1' ],
+606 silly audit   'is-fullwidth-code-point': [ '3.0.0' ],
+606 silly audit   'is-generator-function': [ '1.1.2' ],
+606 silly audit   'is-glob': [ '4.0.3' ],
+606 silly audit   'is-number': [ '7.0.0' ],
+606 silly audit   'is-number-object': [ '1.1.1' ],
+606 silly audit   'is-path-inside': [ '3.0.3' ],
+606 silly audit   isexe: [ '2.0.0' ],
+606 silly audit   jiti: [ '1.21.7' ],
+606 silly audit   'js-tokens': [ '4.0.0' ],
+606 silly audit   'js-yaml': [ '4.2.0' ],
+606 silly audit   argparse: [ '2.0.1' ],
+606 silly audit   'json-buffer': [ '3.0.1' ],
+606 silly audit   'json-stable-stringify-without-jsonify': [ '1.0.1' ],
+606 silly audit   jszip: [ '3.10.1' ],
+606 silly audit   'readable-stream': [ '2.3.8' ],
+606 silly audit   levn: [ '0.4.1' ],
+606 silly audit   'prelude-ls': [ '1.2.1' ],
+606 silly audit   'type-check': [ '0.4.0' ],
+606 silly audit   lie: [ '3.3.0' ],
+606 silly audit   lilconfig: [ '3.1.3' ],
+606 silly audit   'lines-and-columns': [ '1.2.4' ],
+606 silly audit   'lodash.merge': [ '4.6.2' ],
+606 silly audit   'loose-envify': [ '1.4.0' ],
+606 silly audit   'lucide-react': [ '0.468.0' ],
+606 silly audit   merge2: [ '1.4.1' ],
+606 silly audit   micromatch: [ '4.0.8' ],
+606 silly audit   'minimalistic-assert': [ '1.0.1' ],
+606 silly audit   mz: [ '2.7.0' ],
+606 silly audit   nanoid: [ '5.1.11', '3.3.12' ],
+606 silly audit   'natural-compare': [ '1.4.0' ],
+606 silly audit   'next-auth': [ '4.24.14' ],
+606 silly audit   '@panva/hkdf': [ '1.2.1' ],
+606 silly audit   cookie: [ '0.7.2' ],
+606 silly audit   jose: [ '4.15.9' ],
+606 silly audit   'object-hash': [ '2.2.0', '3.0.0' ],
+606 silly audit   'openid-client': [ '5.7.1' ],
+606 silly audit   preact: [ '10.29.2' ],
+606 silly audit   'preact-render-to-string': [ '5.2.6' ],
+606 silly audit   uuid: [ '8.3.2' ],
+606 silly audit   yallist: [ '4.0.0' ],
+606 silly audit   postcss: [ '8.5.15', '8.4.31' ],
+606 silly audit   'source-map-js': [ '1.2.1' ],
+606 silly audit   'normalize-path': [ '3.0.0' ],
+606 silly audit   oauth: [ '0.9.15' ],
+606 silly audit   'object-assign': [ '4.1.1' ],
+606 silly audit   'oidc-token-hash': [ '5.2.0' ],
+606 silly audit   once: [ '1.4.0' ],
+606 silly audit   optionator: [ '0.9.4' ],
+606 silly audit   'deep-is': [ '0.1.4' ],
+606 silly audit   'word-wrap': [ '1.2.5' ],
+606 silly audit   'p-limit': [ '3.1.0' ],
+606 silly audit   'parent-module': [ '1.0.1' ],
+606 silly audit   'path-is-absolute': [ '1.0.1' ],
+606 silly audit   'path-parse': [ '1.0.7' ],
+606 silly audit   picocolors: [ '1.1.1' ],
+606 silly audit   pify: [ '2.3.0' ],
+606 silly audit   pirates: [ '4.0.7' ],
+606 silly audit   'postcss-import': [ '15.1.0' ],
+606 silly audit   'postcss-js': [ '4.1.0' ],
+606 silly audit   'postcss-load-config': [ '6.0.1' ],
+606 silly audit   'postcss-nested': [ '6.2.0' ],
+606 silly audit   'postcss-selector-parser': [ '6.1.2' ],
+606 silly audit   'postcss-value-parser': [ '4.2.0' ],
+606 silly audit   'pretty-format': [ '3.8.0' ],
+606 silly audit   prisma: [ '5.22.0' ],
+606 silly audit   'process-nextick-args': [ '2.0.1' ],
+606 silly audit   'prop-types': [ '15.8.1' ],
+606 silly audit   punycode: [ '2.3.1' ],
+606 silly audit   qs: [ '6.15.2' ],
+606 silly audit   queue: [ '6.0.2' ],
+606 silly audit   'queue-microtask': [ '1.2.3' ],
+606 silly audit   react: [ '18.3.1' ],
+606 silly audit   'react-dom': [ '18.3.1' ],
+606 silly audit   'react-is': [ '16.13.1' ],
+606 silly audit   'read-cache': [ '1.0.0' ],
+606 silly audit   readdirp: [ '3.6.0' ],
+606 silly audit   'resolve-from': [ '4.0.0' ],
+606 silly audit   'safe-buffer': [ '5.1.2' ],
+606 silly audit   sax: [ '1.6.0' ],
+606 silly audit   setimmediate: [ '1.0.5' ],
+606 silly audit   'shebang-regex': [ '3.0.0' ],
+606 silly audit   string_decoder: [ '1.1.1' ],
+606 silly audit   'strip-bom': [ '3.0.0' ],
+606 silly audit   stripe: [ '17.7.0' ],
+606 silly audit   'styled-jsx': [ '5.1.1' ],
+606 silly audit   sucrase: [ '3.35.1' ],
+606 silly audit   '@jridgewell/gen-mapping': [ '0.3.13' ],
+606 silly audit   '@jridgewell/sourcemap-codec': [ '1.5.5' ],
+606 silly audit   '@jridgewell/trace-mapping': [ '0.3.31' ],
+606 silly audit   tailwindcss: [ '3.4.19' ],
+606 silly audit   'text-table': [ '0.2.0' ],
+606 silly audit   thenify: [ '3.3.1' ],
+606 silly audit   'thenify-all': [ '1.6.0' ],
+606 silly audit   'to-regex-range': [ '5.0.1' ],
+606 silly audit   'ts-interface-checker': [ '0.1.13' ],
+606 silly audit   tsx: [ '4.22.4' ],
+606 silly audit   typescript: [ '5.9.3' ],
+606 silly audit   'util-deprecate': [ '1.0.2' ],
+606 silly audit   'which-builtin-type': [ '1.2.1' ],
+606 silly audit   'which-collection': [ '1.0.2' ],
+606 silly audit   wrappy: [ '1.0.2' ],
+606 silly audit   xml: [ '1.0.1' ],
+606 silly audit   'xml-js': [ '1.6.11' ],
+606 silly audit   'yocto-queue': [ '0.1.0' ],
+606 silly audit   zod: [ '3.25.76' ],
+606 silly audit   next: [ '14.2.33' ],
+606 silly audit   '@esbuild/aix-ppc64': [ '0.28.0' ],
+606 silly audit   '@esbuild/android-arm': [ '0.28.0' ],
+606 silly audit   '@esbuild/android-arm64': [ '0.28.0' ],
+606 silly audit   '@esbuild/android-x64': [ '0.28.0' ],
+606 silly audit   '@esbuild/darwin-arm64': [ '0.28.0' ],
+606 silly audit   '@esbuild/darwin-x64': [ '0.28.0' ],
+606 silly audit   '@esbuild/freebsd-arm64': [ '0.28.0' ],
+606 silly audit   '@esbuild/freebsd-x64': [ '0.28.0' ],
+606 silly audit   '@esbuild/linux-arm': [ '0.28.0' ],
+606 silly audit   '@esbuild/linux-arm64': [ '0.28.0' ],
+606 silly audit   '@esbuild/linux-ia32': [ '0.28.0' ],
+606 silly audit   '@esbuild/linux-loong64': [ '0.28.0' ],
+606 silly audit   '@esbuild/linux-mips64el': [ '0.28.0' ],
+606 silly audit   '@esbuild/linux-ppc64': [ '0.28.0' ],
+606 silly audit   '@esbuild/linux-riscv64': [ '0.28.0' ],
+606 silly audit   '@esbuild/linux-s390x': [ '0.28.0' ],
+606 silly audit   '@esbuild/linux-x64': [ '0.28.0' ],
+606 silly audit   '@esbuild/netbsd-arm64': [ '0.28.0' ],
+606 silly audit   '@esbuild/netbsd-x64': [ '0.28.0' ],
+606 silly audit   '@esbuild/openbsd-arm64': [ '0.28.0' ],
+606 silly audit   '@esbuild/openbsd-x64': [ '0.28.0' ],
+606 silly audit   '@esbuild/openharmony-arm64': [ '0.28.0' ],
+606 silly audit   '@esbuild/sunos-x64': [ '0.28.0' ],
+606 silly audit   '@esbuild/win32-arm64': [ '0.28.0' ],
+606 silly audit   '@esbuild/win32-ia32': [ '0.28.0' ],
+606 silly audit   '@next/env': [ '14.2.33' ],
+606 silly audit   'set-function-length': [ '1.2.2' ],
+606 silly audit   'async-function': [ '1.0.0' ],
+606 silly audit   'generator-function': [ '2.0.1' ],
+606 silly audit   'is-map': [ '2.0.3' ],
+606 silly audit   'is-weakmap': [ '2.0.2' ],
+606 silly audit   'is-weakset': [ '2.0.4' ]
+606 silly audit }
+607 http cache for-each@https://registry.npmjs.org/for-each/-/for-each-0.3.5.tgz 0ms (cache hit)
+608 http cache is-weakmap@https://registry.npmjs.org/is-weakmap/-/is-weakmap-2.0.2.tgz 0ms (cache hit)
+609 http cache available-typed-arrays@https://registry.npmjs.org/available-typed-arrays/-/available-typed-arrays-1.0.7.tgz 0ms (cache hit)
+610 http cache possible-typed-array-names@https://registry.npmjs.org/possible-typed-array-names/-/possible-typed-array-names-1.1.0.tgz 0ms (cache hit)
+611 http cache is-weakset@https://registry.npmjs.org/is-weakset/-/is-weakset-2.0.4.tgz 0ms (cache hit)
+612 http cache is-map@https://registry.npmjs.org/is-map/-/is-map-2.0.3.tgz 0ms (cache hit)
+613 http cache is-set@https://registry.npmjs.org/is-set/-/is-set-2.0.3.tgz 0ms (cache hit)
+614 http cache is-symbol@https://registry.npmjs.org/is-symbol/-/is-symbol-1.1.1.tgz 0ms (cache hit)
+615 http cache is-string@https://registry.npmjs.org/is-string/-/is-string-1.1.1.tgz 0ms (cache hit)
+616 http cache is-boolean-object@https://registry.npmjs.org/is-boolean-object/-/is-boolean-object-1.2.2.tgz 0ms (cache hit)
+617 http cache generator-function@https://registry.npmjs.org/generator-function/-/generator-function-2.0.1.tgz 0ms (cache hit)
+618 http cache async-function@https://registry.npmjs.org/async-function/-/async-function-1.0.0.tgz 0ms (cache hit)
+619 http cache object-keys@https://registry.npmjs.org/object-keys/-/object-keys-1.1.1.tgz 0ms (cache hit)
+620 http cache has-property-descriptors@https://registry.npmjs.org/has-property-descriptors/-/has-property-descriptors-1.0.2.tgz 0ms (cache hit)
+621 http cache set-function-length@https://registry.npmjs.org/set-function-length/-/set-function-length-1.2.2.tgz 0ms (cache hit)
+622 http cache define-data-property@https://registry.npmjs.org/define-data-property/-/define-data-property-1.1.4.tgz 0ms (cache hit)
+623 http cache is-callable@https://registry.npmjs.org/is-callable/-/is-callable-1.2.7.tgz 0ms (cache hit)
+624 http cache functions-have-names@https://registry.npmjs.org/functions-have-names/-/functions-have-names-1.2.3.tgz 0ms (cache hit)
+625 http cache safe-regex-test@https://registry.npmjs.org/safe-regex-test/-/safe-regex-test-1.1.0.tgz 0ms (cache hit)
+626 http cache define-properties@https://registry.npmjs.org/define-properties/-/define-properties-1.2.1.tgz 0ms (cache hit)
+627 http cache call-bind@https://registry.npmjs.org/call-bind/-/call-bind-1.0.9.tgz 0ms (cache hit)
+628 http cache dunder-proto@https://registry.npmjs.org/dunder-proto/-/dunder-proto-1.0.1.tgz 0ms (cache hit)
+629 http cache math-intrinsics@https://registry.npmjs.org/math-intrinsics/-/math-intrinsics-1.1.0.tgz 0ms (cache hit)
+630 http cache has-symbols@https://registry.npmjs.org/has-symbols/-/has-symbols-1.1.0.tgz 0ms (cache hit)
+631 http cache hasown@https://registry.npmjs.org/hasown/-/hasown-2.0.4.tgz 0ms (cache hit)
+632 http cache get-proto@https://registry.npmjs.org/get-proto/-/get-proto-1.0.1.tgz 0ms (cache hit)
+633 http cache gopd@https://registry.npmjs.org/gopd/-/gopd-1.2.0.tgz 1ms (cache hit)
+634 http cache es-object-atoms@https://registry.npmjs.org/es-object-atoms/-/es-object-atoms-1.1.2.tgz 0ms (cache hit)
+635 http cache function-bind@https://registry.npmjs.org/function-bind/-/function-bind-1.1.2.tgz 0ms (cache hit)
+636 http cache es-errors@https://registry.npmjs.org/es-errors/-/es-errors-1.3.0.tgz 0ms (cache hit)
+637 http cache get-intrinsic@https://registry.npmjs.org/get-intrinsic/-/get-intrinsic-1.3.0.tgz 0ms (cache hit)
+638 http cache call-bound@https://registry.npmjs.org/call-bound/-/call-bound-1.0.4.tgz 0ms (cache hit)
+639 http cache @next/env@https://registry.npmjs.org/@next/env/-/env-14.2.33.tgz 0ms (cache hit)
+640 http cache call-bound@https://registry.npmjs.org/call-bound/-/call-bound-1.0.4.tgz 0ms (cache hit)
+641 http cache has-tostringtag@https://registry.npmjs.org/has-tostringtag/-/has-tostringtag-1.0.2.tgz 20ms (cache hit)
+642 http cache has-tostringtag@https://registry.npmjs.org/has-tostringtag/-/has-tostringtag-1.0.2.tgz 0ms (cache hit)
+643 http cache call-bound@https://registry.npmjs.org/call-bound/-/call-bound-1.0.4.tgz 0ms (cache hit)
+644 http cache call-bound@https://registry.npmjs.org/call-bound/-/call-bound-1.0.4.tgz 0ms (cache hit)
+645 http cache call-bind-apply-helpers@https://registry.npmjs.org/call-bind-apply-helpers/-/call-bind-apply-helpers-1.0.2.tgz 0ms (cache hit)
+646 http cache next@https://registry.npmjs.org/next/-/next-14.2.33.tgz 0ms (cache hit)
+647 http cache is-regex@https://registry.npmjs.org/is-regex/-/is-regex-1.2.1.tgz 0ms (cache hit)
+648 http cache which-typed-array@https://registry.npmjs.org/which-typed-array/-/which-typed-array-1.1.22.tgz 0ms (cache hit)
+649 http cache call-bound@https://registry.npmjs.org/call-bound/-/call-bound-1.0.4.tgz 0ms (cache hit)
+650 http cache which-collection@https://registry.npmjs.org/which-collection/-/which-collection-1.0.2.tgz 0ms (cache hit)
+651 http cache which-boxed-primitive@https://registry.npmjs.org/which-boxed-primitive/-/which-boxed-primitive-1.1.1.tgz 1ms (cache hit)
+652 http cache is-regex@https://registry.npmjs.org/is-regex/-/is-regex-1.2.1.tgz 0ms (cache hit)
+653 http cache is-weakref@https://registry.npmjs.org/is-weakref/-/is-weakref-1.1.1.tgz 0ms (cache hit)
+654 http cache is-async-function@https://registry.npmjs.org/is-async-function/-/is-async-function-2.1.1.tgz 0ms (cache hit)
+655 http cache es-define-property@https://registry.npmjs.org/es-define-property/-/es-define-property-1.0.1.tgz 0ms (cache hit)
+656 http cache is-generator-function@https://registry.npmjs.org/is-generator-function/-/is-generator-function-1.1.2.tgz 0ms (cache hit)
+657 http cache has-tostringtag@https://registry.npmjs.org/has-tostringtag/-/has-tostringtag-1.0.2.tgz 0ms (cache hit)
+658 http cache picomatch@https://registry.npmjs.org/picomatch/-/picomatch-2.3.2.tgz 0ms (cache hit)
+659 http cache picomatch@https://registry.npmjs.org/picomatch/-/picomatch-2.3.2.tgz 0ms (cache hit)
+660 http cache has-tostringtag@https://registry.npmjs.org/has-tostringtag/-/has-tostringtag-1.0.2.tgz 0ms (cache hit)
+661 http cache call-bound@https://registry.npmjs.org/call-bound/-/call-bound-1.0.4.tgz 0ms (cache hit)
+662 http cache braces@https://registry.npmjs.org/braces/-/braces-3.0.3.tgz 0ms (cache hit)
+663 http cache @esbuild/win32-x64@https://registry.npmjs.org/@esbuild/win32-x64/-/win32-x64-0.28.0.tgz 0ms (cache hit)
+664 http cache call-bound@https://registry.npmjs.org/call-bound/-/call-bound-1.0.4.tgz 0ms (cache hit)
+665 http cache has-tostringtag@https://registry.npmjs.org/has-tostringtag/-/has-tostringtag-1.0.2.tgz 0ms (cache hit)
+666 http cache call-bound@https://registry.npmjs.org/call-bound/-/call-bound-1.0.4.tgz 0ms (cache hit)
+667 http cache is-date-object@https://registry.npmjs.org/is-date-object/-/is-date-object-1.1.0.tgz 0ms (cache hit)
+668 http cache isarray@https://registry.npmjs.org/isarray/-/isarray-2.0.5.tgz 0ms (cache hit)
+669 http cache function.prototype.name@https://registry.npmjs.org/function.prototype.name/-/function.prototype.name-1.1.8.tgz 0ms (cache hit)
+670 silly tarball no local data for is-weakmap@https://registry.npmjs.org/is-weakmap/-/is-weakmap-2.0.2.tgz. Extracting by manifest.
+671 silly tarball no local data for is-map@https://registry.npmjs.org/is-map/-/is-map-2.0.3.tgz. Extracting by manifest.
+672 http cache picomatch@https://registry.npmjs.org/picomatch/-/picomatch-2.3.2.tgz 0ms (cache hit)
+673 silly tarball no local data for @next/env@https://registry.npmjs.org/@next/env/-/env-14.2.33.tgz. Extracting by manifest.
+674 silly tarball no local data for next@https://registry.npmjs.org/next/-/next-14.2.33.tgz. Extracting by manifest.
+675 silly tarball no local data for which-collection@https://registry.npmjs.org/which-collection/-/which-collection-1.0.2.tgz. Extracting by manifest.
+676 silly tarball no local data for is-async-function@https://registry.npmjs.org/is-async-function/-/is-async-function-2.1.1.tgz. Extracting by manifest.
+677 silly tarball no local data for is-generator-function@https://registry.npmjs.org/is-generator-function/-/is-generator-function-1.1.2.tgz. Extracting by manifest.
+678 silly tarball no local data for picomatch@https://registry.npmjs.org/picomatch/-/picomatch-2.3.2.tgz. Extracting by manifest.
+679 silly tarball no local data for picomatch@https://registry.npmjs.org/picomatch/-/picomatch-2.3.2.tgz. Extracting by manifest.
+680 silly tarball no local data for @esbuild/win32-x64@https://registry.npmjs.org/@esbuild/win32-x64/-/win32-x64-0.28.0.tgz. Extracting by manifest.
+681 silly tarball no local data for picomatch@https://registry.npmjs.org/picomatch/-/picomatch-2.3.2.tgz. Extracting by manifest.
+682 http fetch POST 200 https://registry.npmjs.org/-/npm/v1/security/advisories/bulk 1268ms
+683 silly audit report {
+683 silly audit report   glob: [
+683 silly audit report     {
+683 silly audit report       id: 1109842,
+683 silly audit report       url: 'https://github.com/advisories/GHSA-5j98-mcp5-4vw2',
+683 silly audit report       title: 'glob CLI: Command injection via -c/--cmd executes matches with shell:true',
+683 silly audit report       severity: 'high',
+683 silly audit report       vulnerable_versions: '>=10.2.0 <10.5.0',
+683 silly audit report       cwe: [Array],
+683 silly audit report       cvss: [Object]
+683 silly audit report     }
+683 silly audit report   ],
+683 silly audit report   uuid: [
+683 silly audit report     {
+683 silly audit report       id: 1119441,
+683 silly audit report       url: 'https://github.com/advisories/GHSA-w5hq-g745-h8pq',
+683 silly audit report       title: 'uuid: Missing buffer bounds check in v3/v5/v6 when buf is provided',
+683 silly audit report       severity: 'moderate',
+683 silly audit report       vulnerable_versions: '<11.1.1',
+683 silly audit report       cwe: [Array],
+683 silly audit report       cvss: [Object]
+683 silly audit report     }
+683 silly audit report   ],
+683 silly audit report   postcss: [
+683 silly audit report     {
+683 silly audit report       id: 1117015,
+683 silly audit report       url: 'https://github.com/advisories/GHSA-qx2v-qp2m-jg93',
+683 silly audit report       title: 'PostCSS has XSS via Unescaped </style> in its CSS Stringify Output',
+683 silly audit report       severity: 'moderate',
+683 silly audit report       vulnerable_versions: '<8.5.10',
+683 silly audit report       cwe: [Array],
+683 silly audit report       cvss: [Object]
+683 silly audit report     }
+683 silly audit report   ],
+683 silly audit report   next: [
+683 silly audit report     {
+683 silly audit report       id: 1117931,
+683 silly audit report       url: 'https://github.com/advisories/GHSA-8h8q-6873-q5fj',
+683 silly audit report       title: 'Next.js Vulnerable to Denial of Service with Server Components',
+683 silly audit report       severity: 'high',
+683 silly audit report       vulnerable_versions: '>=13.0.0 <15.5.16',
+683 silly audit report       cwe: [Array],
+683 silly audit report       cvss: [Object]
+683 silly audit report     },
+683 silly audit report     {
+683 silly audit report       id: 1111391,
+683 silly audit report       url: 'https://github.com/advisories/GHSA-mwv6-3258-q52c',
+683 silly audit report       title: 'Next Vulnerable to Denial of Service with Server Components',
+683 silly audit report       severity: 'high',
+683 silly audit report       vulnerable_versions: '>=13.3.0 <14.2.34',
+683 silly audit report       cwe: [Array],
+683 silly audit report       cvss: [Object]
+683 silly audit report     },
+683 silly audit report     {
+683 silly audit report       id: 1112182,
+683 silly audit report       url: 'https://github.com/advisories/GHSA-5j59-xgg2-r9c4',
+683 silly audit report       title: 'Next has a Denial of Service with Server Components - Incomplete Fix Follow-Up',
+683 silly audit report       severity: 'high',
+683 silly audit report       vulnerable_versions: '>=13.3.1-canary.0 <14.2.35',
+683 silly audit report       cwe: [Array],
+683 silly audit report       cvss: [Object]
+683 silly audit report     },
+683 silly audit report     {
+683 silly audit report       id: 1118942,
+683 silly audit report       url: 'https://github.com/advisories/GHSA-3g8h-86w9-wvmq',
+683 silly audit report       title: "Next.js's Middleware / Proxy redirects can be cache-poisoned",
+683 silly audit report       severity: 'low',
+683 silly audit report       vulnerable_versions: '>=12.2.0 <15.5.16',
+683 silly audit report       cwe: [Array],
+683 silly audit report       cvss: [Object]
+683 silly audit report     },
+683 silly audit report     {
+683 silly audit report       id: 1118944,
+683 silly audit report       url: 'https://github.com/advisories/GHSA-ffhc-5mcf-pf4q',
+683 silly audit report       title: 'Next.js vulnerable to cross-site scripting in App Router applications using CSP nonces',
+683 silly audit report       severity: 'moderate',
+683 silly audit report       vulnerable_versions: '>=13.4.0 <15.5.16',
+683 silly audit report       cwe: [Array],
+683 silly audit report       cvss: [Object]
+683 silly audit report     },
+683 silly audit report     {
+683 silly audit report       id: 1118946,
+683 silly audit report       url: 'https://github.com/advisories/GHSA-vfv6-92ff-j949',
+683 silly audit report       title: 'Next.js vulnerable to cache poisoning via collisions in React Server Component cache-busting',
+683 silly audit report       severity: 'low',
+683 silly audit report       vulnerable_versions: '>=13.4.6 <15.5.16',
+683 silly audit report       cwe: [Array],
+683 silly audit report       cvss: [Object]
+683 silly audit report     },
+683 silly audit report     {
+683 silly audit report       id: 1118948,
+683 silly audit report       url: 'https://github.com/advisories/GHSA-gx5p-jg67-6x7h',
+683 silly audit report       title: 'Next.js has cross-site scripting in beforeInteractive scripts with untrusted input',
+683 silly audit report       severity: 'moderate',
+683 silly audit report       vulnerable_versions: '>=13.0.0 <15.5.16',
+683 silly audit report       cwe: [Array],
+683 silly audit report       cvss: [Object]
+683 silly audit report     },
+683 silly audit report     {
+683 silly audit report       id: 1118952,
+683 silly audit report       url: 'https://github.com/advisories/GHSA-h64f-5h5j-jqjh',
+683 silly audit report       title: 'Next.js has a Denial of Service in the Image Optimization API',
+683 silly audit report       severity: 'moderate',
+683 silly audit report       vulnerable_versions: '>=10.0.0 <15.5.16',
+683 silly audit report       cwe: [Array],
+683 silly audit report       cvss: [Object]
+683 silly audit report     },
+683 silly audit report     {
+683 silly audit report       id: 1118954,
+683 silly audit report       url: 'https://github.com/advisories/GHSA-c4j6-fc7j-m34r',
+683 silly audit report       title: 'Next.js vulnerable to server-side request forgery in applications using WebSocket upgrades',
+683 silly audit report       severity: 'high',
+683 silly audit report       vulnerable_versions: '>=13.4.13 <15.5.16',
+683 silly audit report       cwe: [Array],
+683 silly audit report       cvss: [Object]
+683 silly audit report     },
+683 silly audit report     {
+683 silly audit report       id: 1118958,
+683 silly audit report       url: 'https://github.com/advisories/GHSA-wfc6-r584-vfw7',
+683 silly audit report       title: 'Next.js vulnerable to cache poisoning in React Server Component responses',
+683 silly audit report       severity: 'moderate',
+683 silly audit report       vulnerable_versions: '>=14.2.0 <15.5.16',
+683 silly audit report       cwe: [Array],
+683 silly audit report       cvss: [Object]
+683 silly audit report     },
+683 silly audit report     {
+683 silly audit report       id: 1118962,
+683 silly audit report       url: 'https://github.com/advisories/GHSA-36qx-fr4f-26g5',
+683 silly audit report       title: 'Next.js has a Middleware / Proxy bypass in Pages Router applications using i18n',
+683 silly audit report       severity: 'high',
+683 silly audit report       vulnerable_versions: '>=12.2.0 <15.5.16',
+683 silly audit report       cwe: [Array],
+683 silly audit report       cvss: [Object]
+683 silly audit report     },
+683 silly audit report     {
+683 silly audit report       id: 1112593,
+683 silly audit report       url: 'https://github.com/advisories/GHSA-9g9p-9gw9-jx7f',
+683 silly audit report       title: 'Next.js self-hosted applications vulnerable to DoS via Image Optimizer remotePatterns configuration',
+683 silly audit report       severity: 'moderate',
+683 silly audit report       vulnerable_versions: '>=10.0.0 <15.5.10',
+683 silly audit report       cwe: [Array],
+683 silly audit report       cvss: [Object]
+683 silly audit report     },
+683 silly audit report     {
+683 silly audit report       id: 1112653,
+683 silly audit report       url: 'https://github.com/advisories/GHSA-h25m-26qc-wcjf',
+683 silly audit report       title: 'Next.js HTTP request deserialization can lead to DoS when using insecure React Server Components',
+683 silly audit report       severity: 'high',
+683 silly audit report       vulnerable_versions: '>=13.0.0 <15.0.8',
+683 silly audit report       cwe: [Array],
+683 silly audit report       cvss: [Object]
+683 silly audit report     },
+683 silly audit report     {
+683 silly audit report       id: 1114897,
+683 silly audit report       url: 'https://github.com/advisories/GHSA-ggv3-7p47-pfv8',
+683 silly audit report       title: 'Next.js: HTTP request smuggling in rewrites',
+683 silly audit report       severity: 'moderate',
+683 silly audit report       vulnerable_versions: '>=9.5.0 <15.5.13',
+683 silly audit report       cwe: [Array],
+683 silly audit report       cvss: [Object]
+683 silly audit report     },
+683 silly audit report     {
+683 silly audit report       id: 1114940,
+683 silly audit report       url: 'https://github.com/advisories/GHSA-3x4c-7xq6-9pq8',
+683 silly audit report       title: 'Next.js: Unbounded next/image disk cache growth can exhaust storage',
+683 silly audit report       severity: 'moderate',
+683 silly audit report       vulnerable_versions: '>=10.0.0 <15.5.14',
+683 silly audit report       cwe: [Array],
+683 silly audit report       cvss: [Object]
+683 silly audit report     },
+683 silly audit report     {
+683 silly audit report       id: 1116376,
+683 silly audit report       url: 'https://github.com/advisories/GHSA-q4gf-8mx6-v5v3',
+683 silly audit report       title: 'Next.js has a Denial of Service with Server Components',
+683 silly audit report       severity: 'high',
+683 silly audit report       vulnerable_versions: '>=13.0.0 <15.5.15',
+683 silly audit report       cwe: [Array],
+683 silly audit report       cvss: [Object]
+683 silly audit report     }
+683 silly audit report   ]
+683 silly audit report }
+684 silly packumentCache corgi:https://registry.npmjs.org/glob cache-miss
+685 silly packumentCache corgi:https://registry.npmjs.org/uuid cache-miss
+686 silly packumentCache corgi:https://registry.npmjs.org/postcss cache-miss
+687 silly packumentCache corgi:https://registry.npmjs.org/next cache-miss
+688 http fetch GET 200 https://registry.npmjs.org/@next/env/-/env-14.2.33.tgz 2561ms (cache miss)
+689 http fetch GET 200 https://registry.npmjs.org/uuid 2203ms (cache revalidated)
+690 silly packumentCache corgi:https://registry.npmjs.org/uuid set size:81812 disposed:false
+691 http fetch GET 200 https://registry.npmjs.org/postcss 4165ms (cache revalidated)
+692 silly packumentCache corgi:https://registry.npmjs.org/postcss set size:344717 disposed:false
+693 http fetch GET 200 https://registry.npmjs.org/glob 4185ms (cache revalidated)
+694 silly packumentCache corgi:https://registry.npmjs.org/glob set size:199194 disposed:false
+695 http fetch GET 200 https://registry.npmjs.org/next 4844ms (cache revalidated)
+696 silly packumentCache corgi:https://registry.npmjs.org/next set size:25186062 disposed:false
+697 silly packumentCache corgi:https://registry.npmjs.org/@next%2feslint-plugin-next cache-miss
+698 http fetch GET 200 https://registry.npmjs.org/picomatch/-/picomatch-2.3.2.tgz 10428ms (cache miss)
+699 http fetch GET 200 https://registry.npmjs.org/which-collection/-/which-collection-1.0.2.tgz 10554ms (cache miss)
+700 http fetch GET 200 https://registry.npmjs.org/is-weakmap/-/is-weakmap-2.0.2.tgz 10625ms (cache miss)
+701 http fetch GET 200 https://registry.npmjs.org/is-map/-/is-map-2.0.3.tgz 10627ms (cache miss)
+702 http fetch GET 200 https://registry.npmjs.org/is-async-function/-/is-async-function-2.1.1.tgz 10616ms (cache miss)
+703 http fetch GET 200 https://registry.npmjs.org/@next%2feslint-plugin-next 386ms (cache revalidated)
+704 silly packumentCache corgi:https://registry.npmjs.org/@next%2feslint-plugin-next set size:3243093 disposed:false
+705 silly packumentCache corgi:https://registry.npmjs.org/next-auth cache-miss
+706 http fetch GET 200 https://registry.npmjs.org/is-generator-function/-/is-generator-function-1.1.2.tgz 10839ms (cache miss)
+707 http fetch GET 200 https://registry.npmjs.org/picomatch/-/picomatch-2.3.2.tgz 10853ms (cache miss)
+708 http fetch GET 200 https://registry.npmjs.org/picomatch/-/picomatch-2.3.2.tgz 10875ms (cache miss)
+709 http fetch GET 200 https://registry.npmjs.org/next-auth 286ms (cache revalidated)
+710 silly packumentCache corgi:https://registry.npmjs.org/next-auth set size:1814253 disposed:false
+711 silly packumentCache corgi:https://registry.npmjs.org/eslint-config-next cache-miss
+712 http fetch GET 200 https://registry.npmjs.org/eslint-config-next 125ms (cache revalidated)
+713 silly packumentCache corgi:https://registry.npmjs.org/eslint-config-next set size:3913735 disposed:false
+714 silly packumentCache corgi:https://registry.npmjs.org/@next-auth%2fprisma-adapter cache-miss
+715 http fetch GET 200 https://registry.npmjs.org/@next-auth%2fprisma-adapter 1209ms (cache revalidated)
+716 silly packumentCache corgi:https://registry.npmjs.org/@next-auth%2fprisma-adapter set size:182297 disposed:false
+717 http fetch GET 200 https://registry.npmjs.org/@esbuild/win32-x64/-/win32-x64-0.28.0.tgz 14330ms (cache miss)
+718 http fetch GET 200 https://registry.npmjs.org/next/-/next-14.2.33.tgz 122794ms (cache miss)
+719 warn deprecated next@14.2.33: This version has a security vulnerability. Please upgrade to a patched version. See https://nextjs.org/blog/security-update-2025-12-11 for more details.
+720 silly ADD node_modules/possible-typed-array-names
+721 silly ADD node_modules/for-each
+722 silly ADD node_modules/available-typed-arrays
+723 silly ADD node_modules/is-weakset
+724 silly ADD node_modules/is-weakset/node_modules/call-bound
+725 silly ADD node_modules/is-weakmap
+726 silly ADD node_modules/is-set
+727 silly ADD node_modules/is-map
+728 silly ADD node_modules/is-symbol
+729 silly ADD node_modules/is-symbol/node_modules/call-bound
+730 silly ADD node_modules/is-string
+731 silly ADD node_modules/is-string/node_modules/has-tostringtag
+732 silly ADD node_modules/is-string/node_modules/call-bound
+733 silly ADD node_modules/is-boolean-object
+734 silly ADD node_modules/is-boolean-object/node_modules/has-tostringtag
+735 silly ADD node_modules/is-boolean-object/node_modules/call-bound
+736 silly ADD node_modules/generator-function
+737 silly ADD node_modules/safe-regex-test
+738 silly ADD node_modules/safe-regex-test/node_modules/has-tostringtag
+739 silly ADD node_modules/safe-regex-test/node_modules/is-regex
+740 silly ADD node_modules/safe-regex-test/node_modules/call-bound
+741 silly ADD node_modules/async-function
+742 silly ADD node_modules/object-keys
+743 silly ADD node_modules/has-property-descriptors
+744 silly ADD node_modules/define-data-property
+745 silly ADD node_modules/set-function-length
+746 silly ADD node_modules/is-callable
+747 silly ADD node_modules/functions-have-names
+748 silly ADD node_modules/define-properties
+749 silly ADD node_modules/call-bind
+750 silly ADD node_modules/dunder-proto
+751 silly ADD node_modules/math-intrinsics
+752 silly ADD node_modules/hasown
+753 silly ADD node_modules/has-symbols
+754 silly ADD node_modules/gopd
+755 silly ADD node_modules/get-proto
+756 silly ADD node_modules/es-object-atoms
+757 silly ADD node_modules/es-define-property
+758 silly ADD node_modules/function-bind
+759 silly ADD node_modules/es-errors
+760 silly ADD node_modules/get-intrinsic
+761 silly ADD node_modules/call-bind-apply-helpers
+762 silly CHANGE node_modules/@next/env
+763 silly ADD node_modules/which-builtin-type/node_modules/which-typed-array
+764 silly ADD node_modules/which-builtin-type/node_modules/which-collection
+765 silly ADD node_modules/which-builtin-type/node_modules/which-boxed-primitive
+766 silly ADD node_modules/which-builtin-type/node_modules/is-weakref
+767 silly ADD node_modules/which-builtin-type/node_modules/is-regex
+768 silly ADD node_modules/which-builtin-type/node_modules/is-generator-function
+769 silly ADD node_modules/which-builtin-type/node_modules/is-date-object
+770 silly ADD node_modules/which-builtin-type/node_modules/is-async-function
+771 silly ADD node_modules/which-builtin-type/node_modules/has-tostringtag
+772 silly ADD node_modules/which-builtin-type/node_modules/function.prototype.name
+773 silly ADD node_modules/which-builtin-type/node_modules/call-bound
+774 silly CHANGE node_modules/which-builtin-type/node_modules/isarray
+775 silly REMOVE node_modules/tailwindcss/node_modules/function-bind
+776 silly REMOVE node_modules/tailwindcss/node_modules/hasown
+777 silly REMOVE node_modules/tailwindcss/node_modules/es-errors
+778 silly ADD node_modules/readdirp/node_modules/picomatch
+779 silly REMOVE node_modules/qs/node_modules/hasown
+780 silly REMOVE node_modules/qs/node_modules/math-intrinsics
+781 silly REMOVE node_modules/qs/node_modules/has-symbols
+782 silly REMOVE node_modules/qs/node_modules/gopd
+783 silly REMOVE node_modules/qs/node_modules/get-intrinsic
+784 silly REMOVE node_modules/qs/node_modules/get-proto
+785 silly REMOVE node_modules/qs/node_modules/function-bind
+786 silly REMOVE node_modules/qs/node_modules/es-object-atoms
+787 silly REMOVE node_modules/qs/node_modules/es-define-property
+788 silly REMOVE node_modules/qs/node_modules/es-errors
+789 silly REMOVE node_modules/qs/node_modules/dunder-proto
+790 silly REMOVE node_modules/qs/node_modules/call-bind-apply-helpers
+791 silly REMOVE node_modules/postcss-import/node_modules/hasown
+792 silly REMOVE node_modules/postcss-import/node_modules/es-errors
+793 silly REMOVE node_modules/postcss-import/node_modules/function-bind
+794 silly CHANGE node_modules/next
+795 silly ADD node_modules/micromatch/node_modules/picomatch
+796 silly ADD node_modules/micromatch/node_modules/braces
+797 silly ADD node_modules/is-number-object/node_modules/has-tostringtag
+798 silly ADD node_modules/is-number-object/node_modules/call-bound
+799 silly ADD node_modules/is-finalizationregistry/node_modules/call-bound
+800 silly REMOVE node_modules/eslint-plugin-react/node_modules/set-function-length
+801 silly REMOVE node_modules/eslint-plugin-react/node_modules/safe-regex-test
+802 silly REMOVE node_modules/eslint-plugin-react/node_modules/possible-typed-array-names
+803 silly REMOVE node_modules/eslint-plugin-react/node_modules/object-keys
+804 silly REMOVE node_modules/eslint-plugin-react/node_modules/math-intrinsics
+805 silly REMOVE node_modules/eslint-plugin-react/node_modules/is-symbol
+806 silly REMOVE node_modules/eslint-plugin-react/node_modules/is-set
+807 silly REMOVE node_modules/eslint-plugin-react/node_modules/is-string
+808 silly REMOVE node_modules/eslint-plugin-react/node_modules/is-callable
+809 silly REMOVE node_modules/eslint-plugin-react/node_modules/is-boolean-object
+810 silly REMOVE node_modules/eslint-plugin-react/node_modules/hasown
+811 silly REMOVE node_modules/eslint-plugin-react/node_modules/has-symbols
+812 silly REMOVE node_modules/eslint-plugin-react/node_modules/has-property-descriptors
+813 silly REMOVE node_modules/eslint-plugin-react/node_modules/gopd
+814 silly REMOVE node_modules/eslint-plugin-react/node_modules/functions-have-names
+815 silly REMOVE node_modules/eslint-plugin-react/node_modules/get-proto
+816 silly REMOVE node_modules/eslint-plugin-react/node_modules/get-intrinsic
+817 silly REMOVE node_modules/eslint-plugin-react/node_modules/function-bind
+818 silly REMOVE node_modules/eslint-plugin-react/node_modules/for-each
+819 silly REMOVE node_modules/eslint-plugin-react/node_modules/es-object-atoms
+820 silly REMOVE node_modules/eslint-plugin-react/node_modules/es-errors
+821 silly REMOVE node_modules/eslint-plugin-react/node_modules/es-define-property
+822 silly REMOVE node_modules/eslint-plugin-react/node_modules/define-data-property
+823 silly REMOVE node_modules/eslint-plugin-react/node_modules/dunder-proto
+824 silly REMOVE node_modules/eslint-plugin-react/node_modules/define-properties
+825 silly REMOVE node_modules/eslint-plugin-react/node_modules/available-typed-arrays
+826 silly REMOVE node_modules/eslint-plugin-react/node_modules/call-bind-apply-helpers
+827 silly REMOVE node_modules/eslint-plugin-react/node_modules/call-bind
+828 silly REMOVE node_modules/eslint-plugin-jsx-a11y/node_modules/set-function-length
+829 silly REMOVE node_modules/eslint-plugin-jsx-a11y/node_modules/safe-regex-test
+830 silly REMOVE node_modules/eslint-plugin-jsx-a11y/node_modules/possible-typed-array-names
+831 silly REMOVE node_modules/eslint-plugin-jsx-a11y/node_modules/object-keys
+832 silly REMOVE node_modules/eslint-plugin-jsx-a11y/node_modules/math-intrinsics
+833 silly REMOVE node_modules/eslint-plugin-jsx-a11y/node_modules/is-symbol
+834 silly REMOVE node_modules/eslint-plugin-jsx-a11y/node_modules/is-string
+835 silly REMOVE node_modules/eslint-plugin-jsx-a11y/node_modules/is-set
+836 silly REMOVE node_modules/eslint-plugin-jsx-a11y/node_modules/is-callable
+837 silly REMOVE node_modules/eslint-plugin-jsx-a11y/node_modules/is-boolean-object
+838 silly REMOVE node_modules/eslint-plugin-jsx-a11y/node_modules/hasown
+839 silly REMOVE node_modules/eslint-plugin-jsx-a11y/node_modules/has-symbols
+840 silly REMOVE node_modules/eslint-plugin-jsx-a11y/node_modules/has-property-descriptors
+841 silly REMOVE node_modules/eslint-plugin-jsx-a11y/node_modules/gopd
+842 silly REMOVE node_modules/eslint-plugin-jsx-a11y/node_modules/get-proto
+843 silly REMOVE node_modules/eslint-plugin-jsx-a11y/node_modules/functions-have-names
+844 silly REMOVE node_modules/eslint-plugin-jsx-a11y/node_modules/get-intrinsic
+845 silly REMOVE node_modules/eslint-plugin-jsx-a11y/node_modules/function-bind
+846 silly REMOVE node_modules/eslint-plugin-jsx-a11y/node_modules/for-each
+847 silly REMOVE node_modules/eslint-plugin-jsx-a11y/node_modules/es-object-atoms
+848 silly REMOVE node_modules/eslint-plugin-jsx-a11y/node_modules/es-errors
+849 silly REMOVE node_modules/eslint-plugin-jsx-a11y/node_modules/es-define-property
+850 silly REMOVE node_modules/eslint-plugin-jsx-a11y/node_modules/call-bind
+851 silly REMOVE node_modules/eslint-plugin-jsx-a11y/node_modules/define-properties
+852 silly REMOVE node_modules/eslint-plugin-jsx-a11y/node_modules/dunder-proto
+853 silly REMOVE node_modules/eslint-plugin-jsx-a11y/node_modules/define-data-property
+854 silly REMOVE node_modules/eslint-plugin-jsx-a11y/node_modules/call-bind-apply-helpers
+855 silly REMOVE node_modules/eslint-plugin-jsx-a11y/node_modules/available-typed-arrays
+856 silly REMOVE node_modules/eslint-plugin-import/node_modules/set-function-length
+857 silly REMOVE node_modules/eslint-plugin-import/node_modules/safe-regex-test
+858 silly REMOVE node_modules/eslint-plugin-import/node_modules/possible-typed-array-names
+859 silly REMOVE node_modules/eslint-plugin-import/node_modules/object-keys
+860 silly REMOVE node_modules/eslint-plugin-import/node_modules/math-intrinsics
+861 silly REMOVE node_modules/eslint-plugin-import/node_modules/is-symbol
+862 silly REMOVE node_modules/eslint-plugin-import/node_modules/is-string
+863 silly REMOVE node_modules/eslint-plugin-import/node_modules/is-set
+864 silly REMOVE node_modules/eslint-plugin-import/node_modules/is-callable
+865 silly REMOVE node_modules/eslint-plugin-import/node_modules/is-boolean-object
+866 silly REMOVE node_modules/eslint-plugin-import/node_modules/hasown
+867 silly REMOVE node_modules/eslint-plugin-import/node_modules/has-symbols
+868 silly REMOVE node_modules/eslint-plugin-import/node_modules/has-property-descriptors
+869 silly REMOVE node_modules/eslint-plugin-import/node_modules/gopd
+870 silly REMOVE node_modules/eslint-plugin-import/node_modules/functions-have-names
+871 silly REMOVE node_modules/eslint-plugin-import/node_modules/get-intrinsic
+872 silly REMOVE node_modules/eslint-plugin-import/node_modules/get-proto
+873 silly REMOVE node_modules/eslint-plugin-import/node_modules/function-bind
+874 silly REMOVE node_modules/eslint-plugin-import/node_modules/for-each
+875 silly REMOVE node_modules/eslint-plugin-import/node_modules/es-object-atoms
+876 silly REMOVE node_modules/eslint-plugin-import/node_modules/es-errors
+877 silly REMOVE node_modules/eslint-plugin-import/node_modules/es-define-property
+878 silly REMOVE node_modules/eslint-plugin-import/node_modules/define-properties
+879 silly REMOVE node_modules/eslint-plugin-import/node_modules/define-data-property
+880 silly REMOVE node_modules/eslint-plugin-import/node_modules/dunder-proto
+881 silly REMOVE node_modules/eslint-plugin-import/node_modules/call-bind-apply-helpers
+882 silly REMOVE node_modules/eslint-plugin-import/node_modules/call-bind
+883 silly REMOVE node_modules/eslint-plugin-import/node_modules/available-typed-arrays
+884 silly REMOVE node_modules/eslint-import-resolver-node/node_modules/set-function-length
+885 silly REMOVE node_modules/eslint-import-resolver-node/node_modules/safe-regex-test
+886 silly REMOVE node_modules/eslint-import-resolver-node/node_modules/possible-typed-array-names
+887 silly REMOVE node_modules/eslint-import-resolver-node/node_modules/object-keys
+888 silly REMOVE node_modules/eslint-import-resolver-node/node_modules/math-intrinsics
+889 silly REMOVE node_modules/eslint-import-resolver-node/node_modules/is-string
+890 silly REMOVE node_modules/eslint-import-resolver-node/node_modules/is-symbol
+891 silly REMOVE node_modules/eslint-import-resolver-node/node_modules/is-set
+892 silly REMOVE node_modules/eslint-import-resolver-node/node_modules/is-boolean-object
+893 silly REMOVE node_modules/eslint-import-resolver-node/node_modules/is-callable
+894 silly REMOVE node_modules/eslint-import-resolver-node/node_modules/hasown
+895 silly REMOVE node_modules/eslint-import-resolver-node/node_modules/has-symbols
+896 silly REMOVE node_modules/eslint-import-resolver-node/node_modules/gopd
+897 silly REMOVE node_modules/eslint-import-resolver-node/node_modules/has-property-descriptors
+898 silly REMOVE node_modules/eslint-import-resolver-node/node_modules/get-proto
+899 silly REMOVE node_modules/eslint-import-resolver-node/node_modules/get-intrinsic
+900 silly REMOVE node_modules/eslint-import-resolver-node/node_modules/functions-have-names
+901 silly REMOVE node_modules/eslint-import-resolver-node/node_modules/function-bind
+902 silly REMOVE node_modules/eslint-import-resolver-node/node_modules/for-each
+903 silly REMOVE node_modules/eslint-import-resolver-node/node_modules/es-object-atoms
+904 silly REMOVE node_modules/eslint-import-resolver-node/node_modules/es-errors
+905 silly REMOVE node_modules/eslint-import-resolver-node/node_modules/es-define-property
+906 silly REMOVE node_modules/eslint-import-resolver-node/node_modules/dunder-proto
+907 silly REMOVE node_modules/eslint-import-resolver-node/node_modules/define-properties
+908 silly REMOVE node_modules/eslint-import-resolver-node/node_modules/define-data-property
+909 silly REMOVE node_modules/eslint-import-resolver-node/node_modules/call-bind-apply-helpers
+910 silly REMOVE node_modules/eslint-import-resolver-node/node_modules/call-bind
+911 silly REMOVE node_modules/eslint-import-resolver-node/node_modules/available-typed-arrays
+912 silly ADD node_modules/esbuild/node_modules/@esbuild/win32-x64
+913 silly ADD node_modules/anymatch/node_modules/picomatch
+914 silly REMOVE node_modules/@esbuild/win32-x64
+915 silly REMOVE node_modules/which-typed-array
+916 silly REMOVE node_modules/which-collection
+917 silly REMOVE node_modules/which-boxed-primitive
+918 silly REMOVE node_modules/picomatch
+919 silly REMOVE node_modules/is-weakref
+920 silly REMOVE node_modules/is-regex
+921 silly REMOVE node_modules/is-generator-function
+922 silly REMOVE node_modules/is-date-object
+923 silly REMOVE node_modules/is-async-function
+924 silly REMOVE node_modules/has-tostringtag
+925 silly REMOVE node_modules/function.prototype.name
+926 silly REMOVE node_modules/call-bound
+927 silly REMOVE node_modules/braces
+928 verbose cwd C:\Users\lenovo\Documents\Codex\2026-06-09\build-a-complete-saas-application-called
+929 verbose os Windows_NT 10.0.26200
+930 verbose node v24.16.0
+931 verbose npm  v11.13.0
+932 verbose exit 0
+933 info ok
